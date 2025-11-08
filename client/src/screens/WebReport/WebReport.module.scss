@@ -1,0 +1,51 @@
+@import '@styles/variable';
+
+.container_table {
+  padding: 20px 40px;
+
+  .bread_crumbs {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 37.34px;;
+
+    .subject_bc {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .title_bc {
+      color: $text_tertiary;
+    }
+  }
+
+  .info_container {
+    display: flex;
+    align-items: self-end;
+    justify-content: space-between;
+    margin-bottom: 40px;
+
+    .button_container {
+
+
+      .button {
+        width: 136px;
+        display: flex;
+        align-items: center;
+        padding: 12px 24px 12px 16px;
+        gap: 4px;
+      }
+    }
+  }
+
+  .table {
+    width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 130%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+}

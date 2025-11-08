@@ -1,0 +1,83 @@
+@import '@styles/variable';
+
+.form {
+  display: flex;
+  flex-direction: column;
+
+  .header_form {
+    padding: 32px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $line_1;
+
+    .close_icon {
+      cursor: pointer;
+    }
+  }
+
+  .fields_container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    .container {
+      position: relative;
+    }
+
+
+    .location {
+      margin-bottom: 76px;
+    }
+
+    .typography {
+      color: $text_primary;
+      margin-bottom: 24px;
+    }
+
+    .container {
+      display: flex;
+      gap: 24px;
+      justify-content: flex-start;
+      align-items: flex-start;
+
+      .complete_container {
+        position: absolute;
+        top: 80px;
+        color: $text_tertiary;
+      }
+    }
+
+    .text_input {
+      margin-bottom: 20px;
+    }
+  }
+
+  .button_container {
+    display: flex;
+    justify-content: flex-start;
+    padding: 32px 40px;
+    border-top: 1px solid $line_1;
+
+    .button_primary {
+      width: 117px;
+    }
+
+    .button_primary_edit {
+      width: 139px;
+    }
+
+    .button_link {
+      width: 133px;
+    }
+  }
+}
+
+.hide {
+  display: none;
+}
+
+
+.box_form {
+  padding: 40px;
+}

@@ -1,0 +1,3152 @@
+[
+  {
+    "Name": "Майкоп",
+    "State": "Республика Адыгея (Адыгея)",
+    "Temperature": -16,
+    "Latitude": 44.6062079,
+    "Longitude": 40.104053
+  },
+  {
+    "Name": "Катанда",
+    "State": "Республика Алтай",
+    "Temperature": -38,
+    "Latitude": 50.1674347,
+    "Longitude": 86.1769294
+  },
+  {
+    "Name": "Кош-Агач",
+    "State": "Республика Алтай",
+    "Temperature": -42,
+    "Latitude": 49.9947055,
+    "Longitude": 88.6628218
+  },
+  {
+    "Name": "Онгудай",
+    "State": "Республика Алтай",
+    "Temperature": -36,
+    "Latitude": 50.7495872,
+    "Longitude": 86.1335256
+  },
+  {
+    "Name": "Яйлю",
+    "State": "Республика Алтай",
+    "Temperature": -24,
+    "Latitude": 51.7691107,
+    "Longitude": 87.6035275
+  },
+  {
+    "Name": "Алейск",
+    "State": "Алтайский край",
+    "Temperature": -35,
+    "Latitude": 52.4986842,
+    "Longitude": 82.7752065
+  },
+  {
+    "Name": "Барнаул",
+    "State": "Алтайский край",
+    "Temperature": -36,
+    "Latitude": 53.3475493,
+    "Longitude": 83.7788448
+  },
+  {
+    "Name": "Бийск",
+    "State": "Алтайский край",
+    "Temperature": -37,
+    "Latitude": 52.5394905,
+    "Longitude": 85.2148673
+  },
+  {
+    "Name": "Змеиногорск",
+    "State": "Алтайский край",
+    "Temperature": -37,
+    "Latitude": 51.1544658,
+    "Longitude": 82.1979928
+  },
+  {
+    "Name": "Родино",
+    "State": "Алтайский край",
+    "Temperature": -37,
+    "Latitude": 52.496135,
+    "Longitude": 80.2104298
+  },
+  {
+    "Name": "Рубцовск",
+    "State": "Алтайский край",
+    "Temperature": -37,
+    "Latitude": 51.5276264,
+    "Longitude": 81.2176174
+  },
+  {
+    "Name": "Славгород",
+    "State": "Алтайский край",
+    "Temperature": -37,
+    "Latitude": 52.9968921,
+    "Longitude": 78.6485041
+  },
+  {
+    "Name": "Тогул",
+    "State": "Алтайский край",
+    "Temperature": -35,
+    "Latitude": 53.4658177,
+    "Longitude": 85.9136273
+  },
+  {
+    "Name": "Архара",
+    "State": "Амурская область",
+    "Temperature": -36,
+    "Latitude": 49.4224283,
+    "Longitude": 130.0858308
+  },
+  {
+    "Name": "Белогорск",
+    "State": "Амурская область",
+    "Temperature": -36,
+    "Latitude": 50.921326,
+    "Longitude": 128.47287
+  },
+  {
+    "Name": "Благовещенск",
+    "State": "Амурская область",
+    "Temperature": -33,
+    "Latitude": 50.2600417,
+    "Longitude": 127.5337378
+  },
+  {
+    "Name": "Бомнак",
+    "State": "Амурская область",
+    "Temperature": -42,
+    "Latitude": 54.709351,
+    "Longitude": 128.844437
+  },
+  {
+    "Name": "Братолюбовка",
+    "State": "Амурская область",
+    "Temperature": -37,
+    "Latitude": 50.786316,
+    "Longitude": 129.422775
+  },
+  {
+    "Name": "Бысса",
+    "State": "Амурская область",
+    "Temperature": -40,
+    "Latitude": 52.407017,
+    "Longitude": 130.5259756
+  },
+  {
+    "Name": "Ерофей Павлович",
+    "State": "Амурская область",
+    "Temperature": -37,
+    "Latitude": 53.959244,
+    "Longitude": 121.9524
+  },
+  {
+    "Name": "Завитинск",
+    "State": "Амурская область",
+    "Temperature": -34,
+    "Latitude": 50.111154,
+    "Longitude": 129.4402341
+  },
+  {
+    "Name": "Зея",
+    "State": "Амурская область",
+    "Temperature": -42,
+    "Latitude": 53.7403584,
+    "Longitude": 127.2716246
+  },
+  {
+    "Name": "Норск",
+    "State": "Амурская область",
+    "Temperature": -41,
+    "Latitude": 52.3347051,
+    "Longitude": 129.9035314
+  },
+  {
+    "Name": "Поярково",
+    "State": "Амурская область",
+    "Temperature": -35,
+    "Latitude": 57.126736,
+    "Longitude": 27.857012
+  },
+  {
+    "Name": "Свободный",
+    "State": "Амурская область",
+    "Temperature": -37,
+    "Latitude": 51.377354,
+    "Longitude": 128.13475
+  },
+  {
+    "Name": "Сковородино",
+    "State": "Амурская область",
+    "Temperature": -39,
+    "Latitude": 53.9862567,
+    "Longitude": 123.9373454
+  },
+  {
+    "Name": "Тында",
+    "State": "Амурская область",
+    "Temperature": -40,
+    "Latitude": 55.149694,
+    "Longitude": 124.7375884
+  },
+  {
+    "Name": "Усть-Нюкжа",
+    "State": "Амурская область",
+    "Temperature": -43,
+    "Latitude": 56.562218,
+    "Longitude": 121.593056
+  },
+  {
+    "Name": "Черняево",
+    "State": "Амурская область",
+    "Temperature": -40,
+    "Latitude": 48.004852,
+    "Longitude": 134.689606
+  },
+  {
+    "Name": "Шимановск",
+    "State": "Амурская область",
+    "Temperature": -37,
+    "Latitude": 51.9987022,
+    "Longitude": 127.6719156
+  },
+  {
+    "Name": "Экимчан",
+    "State": "Амурская область",
+    "Temperature": -42,
+    "Latitude": 53.068481,
+    "Longitude": 132.940369
+  },
+  {
+    "Name": "Архангельск",
+    "State": "Архангельская область",
+    "Temperature": -34,
+    "Latitude": 64.543022,
+    "Longitude": 40.537121
+  },
+  {
+    "Name": "Емецк",
+    "State": "Архангельская область",
+    "Temperature": -32,
+    "Latitude": 63.475128,
+    "Longitude": 41.779667
+  },
+  {
+    "Name": "Каргополь",
+    "State": "Архангельская область",
+    "Temperature": -29,
+    "Latitude": 61.509121,
+    "Longitude": 38.940796
+  },
+  {
+    "Name": "Койнас",
+    "State": "Архангельская область",
+    "Temperature": -41,
+    "Latitude": 64.757095,
+    "Longitude": 47.63567
+  },
+  {
+    "Name": "Котлас",
+    "State": "Архангельская область",
+    "Temperature": -35,
+    "Latitude": 61.252151,
+    "Longitude": 46.647629
+  },
+  {
+    "Name": "Мезень",
+    "State": "Архангельская область",
+    "Temperature": -36,
+    "Latitude": 65.843956,
+    "Longitude": 44.244141
+  },
+  {
+    "Name": "Онега",
+    "State": "Архангельская область",
+    "Temperature": -31,
+    "Latitude": 63.911644,
+    "Longitude": 38.094822
+  },
+  {
+    "Name": "Шенкурск",
+    "State": "Архангельская область",
+    "Temperature": -35,
+    "Latitude": 62.1059279,
+    "Longitude": 42.9076435
+  },
+  {
+    "Name": "Астрахань",
+    "State": "Астраханская область",
+    "Temperature": -20,
+    "Latitude": 46.3498308,
+    "Longitude": 48.0326203
+  },
+  {
+    "Name": "Верхний Баскунчак",
+    "State": "Астраханская область",
+    "Temperature": -23,
+    "Latitude": 48.229256,
+    "Longitude": 46.723019
+  },
+  {
+    "Name": "Белорецк",
+    "State": "Республика Башкортостан",
+    "Temperature": -31,
+    "Latitude": 53.9680705,
+    "Longitude": 58.4099549
+  },
+  {
+    "Name": "Дуван",
+    "State": "Республика Башкортостан",
+    "Temperature": -33,
+    "Latitude": 55.692806,
+    "Longitude": 57.899502
+  },
+  {
+    "Name": "Мелеуз",
+    "State": "Республика Башкортостан",
+    "Temperature": -33,
+    "Latitude": 52.96328,
+    "Longitude": 55.928612
+  },
+  {
+    "Name": "Уфа",
+    "State": "Республика Башкортостан",
+    "Temperature": -33,
+    "Latitude": 54.7261409,
+    "Longitude": 55.947499
+  },
+  {
+    "Name": "Янаул",
+    "State": "Республика Башкортостан",
+    "Temperature": -34,
+    "Latitude": 56.2714237,
+    "Longitude": 54.9294823
+  },
+  {
+    "Name": "Белгород",
+    "State": "Белгородская область",
+    "Temperature": -24,
+    "Latitude": 50.5955595,
+    "Longitude": 36.5873394
+  },
+  {
+    "Name": "Брянск",
+    "State": "Брянская область",
+    "Temperature": -23,
+    "Latitude": 53.2423778,
+    "Longitude": 34.3668288
+  },
+  {
+    "Name": "Бабушкин",
+    "State": "Республика Бурятия",
+    "Temperature": -29,
+    "Latitude": 51.7161749,
+    "Longitude": 105.8635328
+  },
+  {
+    "Name": "Багдарин",
+    "State": "Республика Бурятия",
+    "Temperature": -42,
+    "Latitude": 54.443378,
+    "Longitude": 113.590469
+  },
+  {
+    "Name": "Баргузин",
+    "State": "Республика Бурятия",
+    "Temperature": -41,
+    "Latitude": 54.4375537,
+    "Longitude": 110.5330288
+  },
+  {
+    "Name": "Кяхта",
+    "State": "Республика Бурятия",
+    "Temperature": -31,
+    "Latitude": 50.353176,
+    "Longitude": 106.44915
+  },
+  {
+    "Name": "Монды",
+    "State": "Республика Бурятия",
+    "Temperature": -32,
+    "Latitude": 51.675842,
+    "Longitude": 100.996269
+  },
+  {
+    "Name": "Нижнеангарск",
+    "State": "Республика Бурятия",
+    "Temperature": -33,
+    "Latitude": 55.783573,
+    "Longitude": 109.571762
+  },
+  {
+    "Name": "Сосново-Озерское",
+    "State": "Республика Бурятия",
+    "Temperature": -36,
+    "Latitude": 52.528614,
+    "Longitude": 111.538063
+  },
+  {
+    "Name": "Уакит",
+    "State": "Республика Бурятия",
+    "Temperature": -40,
+    "Latitude": 55.482956,
+    "Longitude": 113.636932
+  },
+  {
+    "Name": "Улан-Удэ",
+    "State": "Республика Бурятия",
+    "Temperature": -35,
+    "Latitude": 51.8357841,
+    "Longitude": 107.5839105
+  },
+  {
+    "Name": "Хоринск",
+    "State": "Республика Бурятия",
+    "Temperature": -38,
+    "Latitude": 52.1615011,
+    "Longitude": 109.7629245
+  },
+  {
+    "Name": "Владимир",
+    "State": "Владимирская область",
+    "Temperature": -27,
+    "Latitude": 56.1288899,
+    "Longitude": 40.4075203
+  },
+  {
+    "Name": "Муром",
+    "State": "Владимирская область",
+    "Temperature": -28,
+    "Latitude": 55.5738,
+    "Longitude": 42.0447
+  },
+  {
+    "Name": "Волгоград",
+    "State": "Волгоградская область",
+    "Temperature": -22,
+    "Latitude": 48.7081906,
+    "Longitude": 44.5153353
+  },
+  {
+    "Name": "Камышин",
+    "State": "Волгоградская область",
+    "Temperature": -24,
+    "Latitude": 50.0808422,
+    "Longitude": 45.4048003
+  },
+  {
+    "Name": "Котельниково",
+    "State": "Волгоградская область",
+    "Temperature": -23,
+    "Latitude": 47.6332274,
+    "Longitude": 43.14109
+  },
+  {
+    "Name": "Новоаннинский",
+    "State": "Волгоградская область",
+    "Temperature": -25,
+    "Latitude": 50.529675,
+    "Longitude": 42.667362
+  },
+  {
+    "Name": "Эльтон",
+    "State": "Волгоградская область",
+    "Temperature": -24,
+    "Latitude": 49.14829255,
+    "Longitude": 46.67982689039627
+  },
+  {
+    "Name": "Бабаево",
+    "State": "Вологодская область",
+    "Temperature": -30,
+    "Latitude": 59.3887129,
+    "Longitude": 35.9499951
+  },
+  {
+    "Name": "Вологда",
+    "State": "Вологодская область",
+    "Temperature": -32,
+    "Latitude": 59.2189391,
+    "Longitude": 39.8933913
+  },
+  {
+    "Name": "Вытегра",
+    "State": "Вологодская область",
+    "Temperature": -32,
+    "Latitude": 61.006498,
+    "Longitude": 36.4514921
+  },
+  {
+    "Name": "Никольск",
+    "State": "Вологодская область",
+    "Temperature": -34,
+    "Latitude": 53.714596,
+    "Longitude": 46.085175
+  },
+  {
+    "Name": "Тотьма",
+    "State": "Вологодская область",
+    "Temperature": -33,
+    "Latitude": 59.9736254,
+    "Longitude": 42.7587335
+  },
+  {
+    "Name": "Воронеж",
+    "State": "Воронежская область",
+    "Temperature": -24,
+    "Latitude": 51.6605982,
+    "Longitude": 39.2005858
+  },
+  {
+    "Name": "Дербент",
+    "State": "Республика Дагестан",
+    "Temperature": -7,
+    "Latitude": 42.057858,
+    "Longitude": 48.2887648
+  },
+  {
+    "Name": "Махачкала",
+    "State": "Республика Дагестан",
+    "Temperature": -13,
+    "Latitude": 42.9830241,
+    "Longitude": 47.5048717
+  },
+  {
+    "Name": "Терекли-Мектеб",
+    "State": "Республика Дагестан",
+    "Temperature": -17,
+    "Latitude": 44.164783,
+    "Longitude": 45.873196
+  },
+  {
+    "Name": "Биробиджан",
+    "State": "Еврейская автономная область",
+    "Temperature": -31,
+    "Latitude": 48.7881668,
+    "Longitude": 132.9282082
+  },
+  {
+    "Name": "Екатерино- Никольское",
+    "State": "Еврейская автономная область",
+    "Temperature": -29,
+    "Latitude": 47.75159,
+    "Longitude": 130.9633241
+  },
+  {
+    "Name": "Облучье",
+    "State": "Еврейская автономная область",
+    "Temperature": -36,
+    "Latitude": 49.0145149,
+    "Longitude": 131.0538038
+  },
+  {
+    "Name": "Агинское",
+    "State": "Забайкальский край",
+    "Temperature": -34,
+    "Latitude": 51.1057609,
+    "Longitude": 114.5408006
+  },
+  {
+    "Name": "Акша",
+    "State": "Забайкальский край",
+    "Temperature": -34,
+    "Latitude": 50.280815,
+    "Longitude": 113.285149
+  },
+  {
+    "Name": "Александровский Завод",
+    "State": "Забайкальский край",
+    "Temperature": -37,
+    "Latitude": 50.923641,
+    "Longitude": 117.934097
+  },
+  {
+    "Name": "Борзя",
+    "State": "Забайкальский край",
+    "Temperature": -38,
+    "Latitude": 50.3851808,
+    "Longitude": 116.5330685
+  },
+  {
+    "Name": "Дарасун",
+    "State": "Забайкальский край",
+    "Temperature": -34,
+    "Latitude": 51.663696,
+    "Longitude": 113.984253
+  },
+  {
+    "Name": "Калакан",
+    "State": "Забайкальский край",
+    "Temperature": -47,
+    "Latitude": 55.3844589,
+    "Longitude": 117.9638253
+  },
+  {
+    "Name": "Красный Чикой",
+    "State": "Забайкальский край",
+    "Temperature": -37,
+    "Latitude": 50.364742,
+    "Longitude": 108.75798
+  },
+  {
+    "Name": "Могоча",
+    "State": "Забайкальский край",
+    "Temperature": -40,
+    "Latitude": 53.7362642,
+    "Longitude": 119.7624853
+  },
+  {
+    "Name": "Нерчинск",
+    "State": "Забайкальский край",
+    "Temperature": -42,
+    "Latitude": 51.97694,
+    "Longitude": 116.588341
+  },
+  {
+    "Name": "Нерчинский Завод",
+    "State": "Забайкальский край",
+    "Temperature": -38,
+    "Latitude": 51.30904,
+    "Longitude": 119.616234
+  },
+  {
+    "Name": "Средний Калар",
+    "State": "Забайкальский край",
+    "Temperature": -46,
+    "Latitude": 55.8621482,
+    "Longitude": 117.3775493
+  },
+  {
+    "Name": "Тунгокочен",
+    "State": "Забайкальский край",
+    "Temperature": -43,
+    "Latitude": 53.5352035,
+    "Longitude": 115.6279401
+  },
+  {
+    "Name": "Тупик",
+    "State": "Забайкальский край",
+    "Temperature": -43,
+    "Latitude": 54.426773,
+    "Longitude": 119.94368
+  },
+  {
+    "Name": "Чара",
+    "State": "Забайкальский край",
+    "Temperature": -45,
+    "Latitude": 58.9467216,
+    "Longitude": 118.8496918
+  },
+  {
+    "Name": "Чита",
+    "State": "Забайкальский край",
+    "Temperature": -37,
+    "Latitude": 52.033409,
+    "Longitude": 113.500893
+  },
+  {
+    "Name": "Иваново",
+    "State": "Ивановская область",
+    "Temperature": -29,
+    "Latitude": 56.9984452,
+    "Longitude": 40.9737394
+  },
+  {
+    "Name": "Кинешма",
+    "State": "Ивановская область",
+    "Temperature": -29,
+    "Latitude": 57.4426901,
+    "Longitude": 42.1687834
+  },
+  {
+    "Name": "Магас",
+    "State": "Республика Ингушетия",
+    "Temperature": -14,
+    "Latitude": 43.1666497,
+    "Longitude": 44.8048191
+  },
+  {
+    "Name": "Алыгджер",
+    "State": "Иркутская область",
+    "Temperature": -34,
+    "Latitude": 53.638992,
+    "Longitude": 98.216751
+  },
+  {
+    "Name": "Байкальск",
+    "State": "Иркутская область",
+    "Temperature": -27,
+    "Latitude": 51.5171917,
+    "Longitude": 104.1410261
+  },
+  {
+    "Name": "Бодайбо",
+    "State": "Иркутская область",
+    "Temperature": -47,
+    "Latitude": 57.8499525,
+    "Longitude": 114.2039967
+  },
+  {
+    "Name": "Братск",
+    "State": "Иркутская область",
+    "Temperature": -39,
+    "Latitude": 56.1517085,
+    "Longitude": 101.6334907
+  },
+  {
+    "Name": "Верхне-марково",
+    "State": "Иркутская область",
+    "Temperature": -48,
+    "Latitude": 57.3256640,
+    "Longitude": 107.0231351
+  },
+  {
+    "Name": "Верхняя Гутара",
+    "State": "Иркутская область",
+    "Temperature": -35,
+    "Latitude": 54.2183043,
+    "Longitude": 96.9745755
+  },
+  {
+    "Name": "Ербогачен",
+    "State": "Иркутская область",
+    "Temperature": -52,
+    "Latitude": 61.275021,
+    "Longitude": 108.009712
+  },
+  {
+    "Name": "Ершово",
+    "State": "Иркутская область",
+    "Temperature": -41,
+    "Latitude": 57.94178,
+    "Longitude": 28.219896
+  },
+  {
+    "Name": "Жигалово",
+    "State": "Иркутская область",
+    "Temperature": -44,
+    "Latitude": 54.812668,
+    "Longitude": 105.15229
+  },
+  {
+    "Name": "Зима",
+    "State": "Иркутская область",
+    "Temperature": -38,
+    "Latitude": 53.9211241,
+    "Longitude": 102.0491543
+  },
+  {
+    "Name": "Ика",
+    "State": "Иркутская область",
+    "Temperature": -50,
+    "Latitude": 59.310707,
+    "Longitude": 106.346397
+  },
+  {
+    "Name": "Иркутск",
+    "State": "Иркутская область",
+    "Temperature": -33,
+    "Latitude": 52.2891225,
+    "Longitude": 104.279829
+  },
+  {
+    "Name": "Киренск",
+    "State": "Иркутская область",
+    "Temperature": -49,
+    "Latitude": 57.776356,
+    "Longitude": 108.116295
+  },
+  {
+    "Name": "Мама",
+    "State": "Иркутская область",
+    "Temperature": -44,
+    "Latitude": 58.310555,
+    "Longitude": 112.903419
+  },
+  {
+    "Name": "Наканно",
+    "State": "Иркутская область",
+    "Temperature": -54,
+    "Latitude": 62.9007,
+    "Longitude": 108.452057
+  },
+  {
+    "Name": "Непа",
+    "State": "Иркутская область",
+    "Temperature": -49,
+    "Latitude": 58.6048177,
+    "Longitude": 106.8151073
+  },
+  {
+    "Name": "Орлинга",
+    "State": "Иркутская область",
+    "Temperature": -45,
+    "Latitude": 56.045906,
+    "Longitude": 105.855743
+  },
+  {
+    "Name": "Перевоз",
+    "State": "Иркутская область",
+    "Temperature": -45,
+    "Latitude": 55.596546,
+    "Longitude": 44.544846
+  },
+  {
+    "Name": "Преображенка",
+    "State": "Иркутская область",
+    "Temperature": -50,
+    "Latitude": 55.7963698,
+    "Longitude": 37.7153466
+  },
+  {
+    "Name": "Тайшет",
+    "State": "Иркутская область",
+    "Temperature": -39,
+    "Latitude": 55.9385304,
+    "Longitude": 98.0196711
+  },
+  {
+    "Name": "Тулун",
+    "State": "Иркутская область",
+    "Temperature": -37,
+    "Latitude": 54.562096,
+    "Longitude": 100.579216
+  },
+  {
+    "Name": "Усть-Ордынский",
+    "State": "Иркутская область",
+    "Temperature": -38,
+    "Latitude": 52.8052218,
+    "Longitude": 104.7534712
+  },
+  {
+    "Name": "Чечуйск",
+    "State": "Иркутская область",
+    "Temperature": -49,
+    "Latitude": 58.0728,
+    "Longitude": 108.708015
+  },
+  {
+    "Name": "Нальчик",
+    "State": "Кабардино- Балкарская Республика",
+    "Temperature": -17,
+    "Latitude": 43.4769604,
+    "Longitude": 43.5966578
+  },
+  {
+    "Name": "Калининград",
+    "State": "Калининградская область",
+    "Temperature": -18,
+    "Latitude": 54.710128,
+    "Longitude": 20.5105838
+  },
+  {
+    "Name": "Элиста",
+    "State": "Республика Калмыкия",
+    "Temperature": -21,
+    "Latitude": 46.306999,
+    "Longitude": 44.270187
+  },
+  {
+    "Name": "Калуга",
+    "State": "Калужская область",
+    "Temperature": -25,
+    "Latitude": 54.5101087,
+    "Longitude": 36.2598115
+  },
+  {
+    "Name": "Апука",
+    "State": "Камчатский край",
+    "Temperature": -28,
+    "Latitude": 60.877494,
+    "Longitude": 170.2599649
+  },
+  {
+    "Name": "Большерецк",
+    "State": "Камчатский край",
+    "Temperature": -27,
+    "Latitude": 52.4375019,
+    "Longitude": 156.3605092
+  },
+  {
+    "Name": "Ича",
+    "State": "Камчатский край",
+    "Temperature": -26,
+    "Latitude": 55.68387636523961,
+    "Longitude": 155.65159543839314
+  },
+  {
+    "Name": "Ключи",
+    "State": "Камчатский край",
+    "Temperature": -33,
+    "Latitude": 56.8261111,
+    "Longitude": 43.5352778
+  },
+  {
+    "Name": "Козыревск",
+    "State": "Камчатский край",
+    "Temperature": -35,
+    "Latitude": 56.0498765,
+    "Longitude": 159.8703005
+  },
+  {
+    "Name": "Корф",
+    "State": "Камчатский край",
+    "Temperature": -29,
+    "Latitude": 60.372547,
+    "Longitude": 166.016998
+  },
+  {
+    "Name": "Кроноки",
+    "State": "Камчатский край",
+    "Temperature": -20,
+    "Latitude": 54.5912897,
+    "Longitude": 161.1615152
+  },
+  {
+    "Name": "Лопатка, мыс",
+    "State": "Камчатский край",
+    "Temperature": -13,
+    "Latitude": 50.953458,
+    "Longitude": 156.762062
+  },
+  {
+    "Name": "Мильково",
+    "State": "Камчатский край",
+    "Temperature": -36,
+    "Latitude": 59.296898,
+    "Longitude": 39.288963
+  },
+  {
+    "Name": "Начики",
+    "State": "Камчатский край",
+    "Temperature": -32,
+    "Latitude": 53.1112777,
+    "Longitude": 157.7436816
+  },
+  {
+    "Name": "о.Беринга",
+    "State": "Камчатский край",
+    "Temperature": -11,
+    "Latitude": 55.02157535,
+    "Longitude": 166.2712426202092
+  },
+  {
+    "Name": "Оссора",
+    "State": "Камчатский край",
+    "Temperature": -31,
+    "Latitude": 59.247414,
+    "Longitude": 163.069931
+  },
+  {
+    "Name": "Петропавловск-Камчатский",
+    "State": "Камчатский край",
+    "Temperature": -18,
+    "Latitude": 53.0199838,
+    "Longitude": 158.6471356
+  },
+  {
+    "Name": "Семлячики",
+    "State": "Камчатский край",
+    "Temperature": -15,
+    "Latitude": 61.3501694,
+    "Longitude": 169.7829379
+  },
+  {
+    "Name": "Соболево",
+    "State": "Камчатский край",
+    "Temperature": -30,
+    "Latitude": 59.2957,
+    "Longitude": 38.204399
+  },
+  {
+    "Name": "Усть-Воямполка",
+    "State": "Камчатский край",
+    "Temperature": -34,
+    "Latitude": 58.5086027,
+    "Longitude": 159.1747002
+  },
+  {
+    "Name": "Усть-Камчатск",
+    "State": "Камчатский край",
+    "Temperature": -28,
+    "Latitude": 56.2400377,
+    "Longitude": 162.5369568
+  },
+  {
+    "Name": "Усть-Хайрюзово",
+    "State": "Камчатский край",
+    "Temperature": -30,
+    "Latitude": 57.0942927,
+    "Longitude": 156.7412228
+  },
+  {
+    "Name": "Черкесск",
+    "State": "Карачаево-Черкесская Республика",
+    "Temperature": -16,
+    "Latitude": 44.2285229,
+    "Longitude": 42.048257
+  },
+  {
+    "Name": "Калевала",
+    "State": "Республика Карелия",
+    "Temperature": -33,
+    "Latitude": 65.200096,
+    "Longitude": 31.180172
+  },
+  {
+    "Name": "Кемь",
+    "State": "Республика Карелия",
+    "Temperature": -28,
+    "Latitude": 64.9550895,
+    "Longitude": 34.5697446
+  },
+  {
+    "Name": "Олонец",
+    "State": "Республика Карелия",
+    "Temperature": -29,
+    "Latitude": 60.979276,
+    "Longitude": 32.9749376
+  },
+  {
+    "Name": "Паданы",
+    "State": "Республика Карелия",
+    "Temperature": -30,
+    "Latitude": 63.28297,
+    "Longitude": 33.41502
+  },
+  {
+    "Name": "Петрозаводск",
+    "State": "Республика Карелия",
+    "Temperature": -28,
+    "Latitude": 61.7900426,
+    "Longitude": 34.390007
+  },
+  {
+    "Name": "Реболы",
+    "State": "Республика Карелия",
+    "Temperature": -34,
+    "Latitude": 63.829979,
+    "Longitude": 30.808323
+  },
+  {
+    "Name": "Сортавала",
+    "State": "Республика Карелия",
+    "Temperature": -28,
+    "Latitude": 61.70274,
+    "Longitude": 30.691231
+  },
+  {
+    "Name": "Кемерово",
+    "State": "Кемеровская область",
+    "Temperature": -39,
+    "Latitude": 55.3550907,
+    "Longitude": 86.0871213
+  },
+  {
+    "Name": "Киселевск",
+    "State": "Кемеровская область",
+    "Temperature": -35,
+    "Latitude": 54.0049872,
+    "Longitude": 86.6354771
+  },
+  {
+    "Name": "Кондома",
+    "State": "Кемеровская область",
+    "Temperature": -36,
+    "Latitude": 52.8953886,
+    "Longitude": 87.2878243
+  },
+  {
+    "Name": "Мариинск",
+    "State": "Кемеровская область",
+    "Temperature": -39,
+    "Latitude": 56.206299,
+    "Longitude": 87.751259
+  },
+  {
+    "Name": "Тайга",
+    "State": "Кемеровская область",
+    "Temperature": -39,
+    "Latitude": 56.065071,
+    "Longitude": 85.631325
+  },
+  {
+    "Name": "Тисуль",
+    "State": "Кемеровская область",
+    "Temperature": -39,
+    "Latitude": 55.763851,
+    "Longitude": 88.3130216
+  },
+  {
+    "Name": "Топки",
+    "State": "Кемеровская область",
+    "Temperature": -37,
+    "Latitude": 55.2751962,
+    "Longitude": 85.6228741
+  },
+  {
+    "Name": "Усть-Кабырза",
+    "State": "Кемеровская область",
+    "Temperature": -39,
+    "Latitude": 52.824162,
+    "Longitude": 88.445816
+  },
+  {
+    "Name": "Кильмезь",
+    "State": "Кировская область",
+    "Temperature": -31,
+    "Latitude": 57.2123061,
+    "Longitude": 51.6696668
+  },
+  {
+    "Name": "Киров",
+    "State": "Кировская область",
+    "Temperature": -32,
+    "Latitude": 58.6035661,
+    "Longitude": 49.6666241
+  },
+  {
+    "Name": "Нагорское",
+    "State": "Кировская область",
+    "Temperature": -33,
+    "Latitude": 59.2774289,
+    "Longitude": 39.7754171
+  },
+  {
+    "Name": "Вендинга",
+    "State": "Республика Коми",
+    "Temperature": -39,
+    "Latitude": 63.44104,
+    "Longitude": 47.910652
+  },
+  {
+    "Name": "Воркута",
+    "State": "Республика Коми",
+    "Temperature": -41,
+    "Latitude": 67.5035662,
+    "Longitude": 64.0627028
+  },
+  {
+    "Name": "Объячево",
+    "State": "Республика Коми",
+    "Temperature": -34,
+    "Latitude": 60.334034,
+    "Longitude": 49.618275
+  },
+  {
+    "Name": "Петрунь",
+    "State": "Республика Коми",
+    "Temperature": -44,
+    "Latitude": 66.4729886,
+    "Longitude": 60.7399565
+  },
+  {
+    "Name": "Печора",
+    "State": "Республика Коми",
+    "Temperature": -43,
+    "Latitude": 65.7109698,
+    "Longitude": 54.8179912
+  },
+  {
+    "Name": "Сыктывкар",
+    "State": "Республика Коми",
+    "Temperature": -35,
+    "Latitude": 61.6685237,
+    "Longitude": 50.8352024
+  },
+  {
+    "Name": "Троицко-Печорское",
+    "State": "Республика Коми",
+    "Temperature": -39,
+    "Latitude": 62.714462,
+    "Longitude": 56.185379
+  },
+  {
+    "Name": "Усть-Уса",
+    "State": "Республика Коми",
+    "Temperature": -41,
+    "Latitude": 65.979576,
+    "Longitude": 56.913139
+  },
+  {
+    "Name": "Усть-Цильма",
+    "State": "Республика Коми",
+    "Temperature": -40,
+    "Latitude": 65.438683,
+    "Longitude": 52.156208
+  },
+  {
+    "Name": "Усть-Щугор",
+    "State": "Республика Коми",
+    "Temperature": -45,
+    "Latitude": 64.267342,
+    "Longitude": 57.616879
+  },
+  {
+    "Name": "Ухта",
+    "State": "Республика Коми",
+    "Temperature": -38,
+    "Latitude": 63.5623797,
+    "Longitude": 53.6842376
+  },
+  {
+    "Name": "Кострома",
+    "State": "Костромская область",
+    "Temperature": -29,
+    "Latitude": 57.7679158,
+    "Longitude": 40.9269141
+  },
+  {
+    "Name": "Чухлома",
+    "State": "Костромская область",
+    "Temperature": -32,
+    "Latitude": 58.7560222,
+    "Longitude": 42.68065
+  },
+  {
+    "Name": "Шарья",
+    "State": "Костромская область",
+    "Temperature": -32,
+    "Latitude": 58.37257,
+    "Longitude": 45.519306
+  },
+  {
+    "Name": "Красная Поляна",
+    "State": "Краснодарский край",
+    "Temperature": -7,
+    "Latitude": 43.6779574,
+    "Longitude": 40.2069574
+  },
+  {
+    "Name": "Краснодар",
+    "State": "Краснодарский край",
+    "Temperature": -15,
+    "Latitude": 45.0351532,
+    "Longitude": 38.9772396
+  },
+  {
+    "Name": "Приморско-Ахтарск",
+    "State": "Краснодарский край",
+    "Temperature": -15,
+    "Latitude": 46.043181,
+    "Longitude": 38.1554803
+  },
+  {
+    "Name": "Сочи",
+    "State": "Краснодарский край",
+    "Temperature": -3,
+    "Latitude": 43.5854823,
+    "Longitude": 39.723109
+  },
+  {
+    "Name": "Тихорецк",
+    "State": "Краснодарский край",
+    "Temperature": -17,
+    "Latitude": 45.854679,
+    "Longitude": 40.128124
+  },
+  {
+    "Name": "Агата",
+    "State": "Красноярский край",
+    "Temperature": -53,
+    "Latitude": 66.9660955244818,
+    "Longitude": 91.88080758369823
+  },
+  {
+    "Name": "Ачинск",
+    "State": "Красноярский край",
+    "Temperature": -36,
+    "Latitude": 56.2694846,
+    "Longitude": 90.4953964
+  },
+  {
+    "Name": "Байкит",
+    "State": "Красноярский край",
+    "Temperature": -50,
+    "Latitude": 61.6808261,
+    "Longitude": 96.3830221
+  },
+  {
+    "Name": "Боготол",
+    "State": "Красноярский край",
+    "Temperature": -37,
+    "Latitude": 56.211464,
+    "Longitude": 89.531639
+  },
+  {
+    "Name": "Богучаны",
+    "State": "Красноярский край",
+    "Temperature": -45,
+    "Latitude": 58.382816,
+    "Longitude": 97.461578
+  },
+  {
+    "Name": "Ванавара",
+    "State": "Красноярский край",
+    "Temperature": -51,
+    "Latitude": 60.345203,
+    "Longitude": 102.28093
+  },
+  {
+    "Name": "Вельмо",
+    "State": "Красноярский край",
+    "Temperature": -48,
+    "Latitude": 60.960809,
+    "Longitude": 93.6843671
+  },
+  {
+    "Name": "Верхнеимбатск",
+    "State": "Красноярский край",
+    "Temperature": -47,
+    "Latitude": 63.1569728,
+    "Longitude": 87.9639337
+  },
+  {
+    "Name": "Волочанка",
+    "State": "Красноярский край",
+    "Temperature": -50,
+    "Latitude": 70.9769481,
+    "Longitude": 94.5394725
+  },
+  {
+    "Name": "Диксон",
+    "State": "Красноярский край",
+    "Temperature": -40,
+    "Latitude": 73.5084564,
+    "Longitude": 80.5227886
+  },
+  {
+    "Name": "Дудинка",
+    "State": "Красноярский край",
+    "Temperature": -47,
+    "Latitude": 69.406067,
+    "Longitude": 86.175072
+  },
+  {
+    "Name": "Енисейск",
+    "State": "Красноярский край",
+    "Temperature": -44,
+    "Latitude": 58.4532212,
+    "Longitude": 92.1748169
+  },
+  {
+    "Name": "Игарка",
+    "State": "Красноярский край",
+    "Temperature": -49,
+    "Latitude": 67.4566185,
+    "Longitude": 86.5308425
+  },
+  {
+    "Name": "Канск",
+    "State": "Красноярский край",
+    "Temperature": -40,
+    "Latitude": 56.205997,
+    "Longitude": 95.706787
+  },
+  {
+    "Name": "Красноярск",
+    "State": "Красноярский край",
+    "Temperature": -37,
+    "Latitude": 56.0091173,
+    "Longitude": 92.872586
+  },
+  {
+    "Name": "Минусинск",
+    "State": "Красноярский край",
+    "Temperature": -40,
+    "Latitude": 53.7004076,
+    "Longitude": 91.6848003
+  },
+  {
+    "Name": "Тура",
+    "State": "Красноярский край",
+    "Temperature": -53,
+    "Latitude": 58.1787106,
+    "Longitude": 63.0699563
+  },
+  {
+    "Name": "Туруханск",
+    "State": "Красноярский край",
+    "Temperature": -48,
+    "Latitude": 65.7934285,
+    "Longitude": 87.9589375
+  },
+  {
+    "Name": "Хатанга",
+    "State": "Красноярский край",
+    "Temperature": -50,
+    "Latitude": 72.5720585,
+    "Longitude": 104.2904408
+  },
+  {
+    "Name": "Челюскин, мыс",
+    "State": "Красноярский край",
+    "Temperature": -41,
+    "Latitude": 77.7231033,
+    "Longitude": 104.2564812
+  },
+  {
+    "Name": "Ярцево",
+    "State": "Красноярский край",
+    "Temperature": -46,
+    "Latitude": 55.0662279,
+    "Longitude": 32.6883609
+  },
+  {
+    "Name": "Ай-Петри",
+    "State": "Республика Крым",
+    "Temperature": -16,
+    "Latitude": 56.4473761,
+    "Longitude": 84.9156835583498
+  },
+  {
+    "Name": "Керчь",
+    "State": "Республика Крым",
+    "Temperature": -12,
+    "Latitude": 55.93546694890716,
+    "Longitude": 87.37510012464656
+  },
+  {
+    "Name": "Клепинино",
+    "State": "Республика Крым",
+    "Temperature": -14,
+    "Latitude": 58.7774773,
+    "Longitude": 42.446317
+  },
+  {
+    "Name": "Севастополь",
+    "State": "Республика Крым",
+    "Temperature": -7,
+    "Latitude": 53.456383,
+    "Longitude": 35.186371
+  },
+  {
+    "Name": "Симферополь",
+    "State": "Республика Крым",
+    "Temperature": -13,
+    "Latitude": 44.9502809,
+    "Longitude": 34.0979997
+  },
+  {
+    "Name": "Феодосия",
+    "State": "Республика Крым",
+    "Temperature": -12,
+    "Latitude": 44.87326795,
+    "Longitude": 37.74862233101722
+  },
+  {
+    "Name": "Ялта",
+    "State": "Республика Крым",
+    "Temperature": -4,
+    "Latitude": 53.4784578,
+    "Longitude": 38.0320458
+  },
+  {
+    "Name": "Курган",
+    "State": "Курганская область",
+    "Temperature": -36,
+    "Latitude": 55.4409357,
+    "Longitude": 65.3421169
+  },
+  {
+    "Name": "Курск",
+    "State": "Курская область",
+    "Temperature": -23,
+    "Latitude": 51.7309249,
+    "Longitude": 36.1923123
+  },
+  {
+    "Name": "Выборг",
+    "State": "Ленинградская область",
+    "Temperature": -26,
+    "Latitude": 60.709217,
+    "Longitude": 28.744051
+  },
+  {
+    "Name": "Новая Ладога",
+    "State": "Ленинградская область",
+    "Temperature": -27,
+    "Latitude": 60.1052,
+    "Longitude": 32.3147
+  },
+  {
+    "Name": "Санкт-Петербург",
+    "State": "Ленинградская область",
+    "Temperature": -24,
+    "Latitude": 59.9606739,
+    "Longitude": 30.1586551
+  },
+  {
+    "Name": "Тихвин",
+    "State": "Ленинградская область",
+    "Temperature": -29,
+    "Latitude": 59.644323,
+    "Longitude": 33.5418624
+  },
+  {
+    "Name": "Липецк",
+    "State": "Липецкая область",
+    "Temperature": -25,
+    "Latitude": 52.6041877,
+    "Longitude": 39.5936899
+  },
+  {
+    "Name": "Брохово",
+    "State": "Магаданская область",
+    "Temperature": -35,
+    "Latitude": 59.636710199999996,
+    "Longitude": 154.296543
+  },
+  {
+    "Name": "Магадан",
+    "State": "Магаданская область",
+    "Temperature": -28,
+    "Latitude": 59.5604768,
+    "Longitude": 150.7988617
+  },
+  {
+    "Name": "Омсукчан",
+    "State": "Магаданская область",
+    "Temperature": -48,
+    "Latitude": 62.5127643,
+    "Longitude": 155.7823514
+  },
+  {
+    "Name": "Палатка",
+    "State": "Магаданская область",
+    "Temperature": -35,
+    "Latitude": 60.1022208,
+    "Longitude": 150.9370006
+  },
+  {
+    "Name": "Среднекан",
+    "State": "Магаданская область",
+    "Temperature": -50,
+    "Latitude": 62.29024022314737,
+    "Longitude": 152.67713476627156
+  },
+  {
+    "Name": "Сусуман",
+    "State": "Магаданская область",
+    "Temperature": -54,
+    "Latitude": 62.779732,
+    "Longitude": 148.15361
+  },
+  {
+    "Name": "Йошкар-Ола",
+    "State": "Республика Марий Эл",
+    "Temperature": -31,
+    "Latitude": 56.6326996,
+    "Longitude": 47.8975847
+  },
+  {
+    "Name": "Саранск",
+    "State": "Республика Мордовия",
+    "Temperature": -28,
+    "Latitude": 54.18671,
+    "Longitude": 45.18383
+  },
+  {
+    "Name": "Дмитров",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 56.3450695,
+    "Longitude": 37.5200723
+  },
+  {
+    "Name": "Кашира",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 54.837449,
+    "Longitude": 38.1505119
+  },
+  {
+    "Name": "Можайск",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 55.506478,
+    "Longitude": 36.0213092
+  },
+  {
+    "Name": "Москва",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 55.625578,
+    "Longitude": 37.6063916
+  },
+  {
+    "Name": "Наро-Фоминск",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 55.3842784,
+    "Longitude": 36.723507
+  },
+  {
+    "Name": "Новомосковский АО",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 43.041594967931275,
+    "Longitude": 44.199178422545046
+  },
+  {
+    "Name": "Троицкий АО",
+    "State": "Московская область",
+    "Temperature": -26,
+    "Latitude": 52.764179,
+    "Longitude": 35.4751685
+  },
+  {
+    "Name": "Черусти",
+    "State": "Московская область",
+    "Temperature": -27,
+    "Latitude": 55.5434887,
+    "Longitude": 40.0050347
+  },
+  {
+    "Name": "Вайда-Губа",
+    "State": "Мурманская область",
+    "Temperature": -16,
+    "Latitude": 69.9480262,
+    "Longitude": 31.9445404
+  },
+  {
+    "Name": "Кандалакша",
+    "State": "Мурманская область",
+    "Temperature": -30,
+    "Latitude": 67.1507901,
+    "Longitude": 32.4082716
+  },
+  {
+    "Name": "Ковдор",
+    "State": "Мурманская область",
+    "Temperature": -32,
+    "Latitude": 67.563049,
+    "Longitude": 30.474108
+  },
+  {
+    "Name": "Краснощелье",
+    "State": "Мурманская область",
+    "Temperature": -34,
+    "Latitude": 56.8602018,
+    "Longitude": 43.6679606
+  },
+  {
+    "Name": "Ловозеро",
+    "State": "Мурманская область",
+    "Temperature": -34,
+    "Latitude": 68.0058828,
+    "Longitude": 35.0172148
+  },
+  {
+    "Name": "Мончегорск",
+    "State": "Мурманская область",
+    "Temperature": -32,
+    "Latitude": 67.939903,
+    "Longitude": 32.931679
+  },
+  {
+    "Name": "Мурманск",
+    "State": "Мурманская область",
+    "Temperature": -28,
+    "Latitude": 68.970665,
+    "Longitude": 33.07497
+  },
+  {
+    "Name": "Ниванкюль",
+    "State": "Мурманская область",
+    "Temperature": -34,
+    "Latitude": 68.3529759,
+    "Longitude": 30.722075
+  },
+  {
+    "Name": "Пялица",
+    "State": "Мурманская область",
+    "Temperature": -26,
+    "Latitude": 66.46337552147192,
+    "Longitude": 39.340380322013885
+  },
+  {
+    "Name": "о.Сосновец",
+    "State": "Мурманская область",
+    "Temperature": -24,
+    "Latitude": 59.575226,
+    "Longitude": 40.111561
+  },
+  {
+    "Name": "Териберка",
+    "State": "Мурманская область",
+    "Temperature": -21,
+    "Latitude": 69.1641329,
+    "Longitude": 35.1458289
+  },
+  {
+    "Name": "Умба",
+    "State": "Мурманская область",
+    "Temperature": -29,
+    "Latitude": 66.6780339,
+    "Longitude": 34.3376019
+  },
+  {
+    "Name": "Варандей",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -36,
+    "Latitude": 68.827538,
+    "Longitude": 58.07885
+  },
+  {
+    "Name": "Индига",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -35,
+    "Latitude": 67.655884,
+    "Longitude": 49.029373
+  },
+  {
+    "Name": "Канин Нос",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -24,
+    "Latitude": 68.6446429,
+    "Longitude": 43.3855889
+  },
+  {
+    "Name": "Коткино",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -41,
+    "Latitude": 58.0461976,
+    "Longitude": 38.3897716
+  },
+  {
+    "Name": "Нарьян-Мар",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -39,
+    "Latitude": 67.6380175,
+    "Longitude": 53.0071044
+  },
+  {
+    "Name": "Ходовариха",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -32,
+    "Latitude": 68.931625,
+    "Longitude": 53.755978
+  },
+  {
+    "Name": "Хоседа-Хард",
+    "State": "Ненецкий автономный округ",
+    "Temperature": -42,
+    "Latitude": 67.04226405,
+    "Longitude": 59.412718981785375
+  },
+  {
+    "Name": "Арзамас",
+    "State": "Нижегородская область",
+    "Temperature": -29,
+    "Latitude": 55.3857356,
+    "Longitude": 43.8165228
+  },
+  {
+    "Name": "Выкса",
+    "State": "Нижегородская область",
+    "Temperature": -28,
+    "Latitude": 55.318774,
+    "Longitude": 42.1800408
+  },
+  {
+    "Name": "Нижний Новгород",
+    "State": "Нижегородская область",
+    "Temperature": -27,
+    "Latitude": 56.3264816,
+    "Longitude": 44.0051395
+  },
+  {
+    "Name": "Боровичи",
+    "State": "Новгородская область",
+    "Temperature": -29,
+    "Latitude": 58.389009,
+    "Longitude": 33.9068275
+  },
+  {
+    "Name": "Великий Новгород",
+    "State": "Новгородская область",
+    "Temperature": -27,
+    "Latitude": 58.5609587,
+    "Longitude": 31.2809005856491
+  },
+  {
+    "Name": "Барабинск",
+    "State": "Новосибирская область",
+    "Temperature": -38,
+    "Latitude": 55.3567611,
+    "Longitude": 78.350348
+  },
+  {
+    "Name": "Болотное",
+    "State": "Новосибирская область",
+    "Temperature": -38,
+    "Latitude": 55.6715707,
+    "Longitude": 84.388557
+  },
+  {
+    "Name": "Карасук",
+    "State": "Новосибирская область",
+    "Temperature": -37,
+    "Latitude": 53.73447,
+    "Longitude": 78.032372
+  },
+  {
+    "Name": "Кочки",
+    "State": "Новосибирская область",
+    "Temperature": -38,
+    "Latitude": 51.0039418,
+    "Longitude": 37.2191178
+  },
+  {
+    "Name": "Купино",
+    "State": "Новосибирская область",
+    "Temperature": -38,
+    "Latitude": 54.364929,
+    "Longitude": 77.30854
+  },
+  {
+    "Name": "Кыштовка",
+    "State": "Новосибирская область",
+    "Temperature": -39,
+    "Latitude": 56.55957,
+    "Longitude": 76.624588
+  },
+  {
+    "Name": "Новосибирск",
+    "State": "Новосибирская область",
+    "Temperature": -37,
+    "Latitude": 55.0288307,
+    "Longitude": 82.9226887
+  },
+  {
+    "Name": "Татарск",
+    "State": "Новосибирская область",
+    "Temperature": -37,
+    "Latitude": 55.216961,
+    "Longitude": 75.962196
+  },
+  {
+    "Name": "Чулым",
+    "State": "Новосибирская область",
+    "Temperature": -38,
+    "Latitude": 55.09,
+    "Longitude": 80.970459
+  },
+  {
+    "Name": "Исиль-Куль",
+    "State": "Омская область",
+    "Temperature": -36,
+    "Latitude": 54.904892,
+    "Longitude": 71.259987
+  },
+  {
+    "Name": "Омск",
+    "State": "Омская область",
+    "Temperature": -36,
+    "Latitude": 54.991375,
+    "Longitude": 73.371529
+  },
+  {
+    "Name": "Тара",
+    "State": "Омская область",
+    "Temperature": -38,
+    "Latitude": 56.902587,
+    "Longitude": 74.3698652
+  },
+  {
+    "Name": "Черлак",
+    "State": "Омская область",
+    "Temperature": -36,
+    "Latitude": 54.154067,
+    "Longitude": 74.7974987
+  },
+  {
+    "Name": "Кувандык",
+    "State": "Оренбургская область",
+    "Temperature": -31,
+    "Latitude": 51.478756,
+    "Longitude": 57.350796
+  },
+  {
+    "Name": "Оренбург",
+    "State": "Оренбургская область",
+    "Temperature": -29,
+    "Latitude": 51.7671248,
+    "Longitude": 55.0978517
+  },
+  {
+    "Name": "Сорочинск",
+    "State": "Оренбургская область",
+    "Temperature": -30,
+    "Latitude": 52.426971,
+    "Longitude": 53.154175
+  },
+  {
+    "Name": "Орел",
+    "State": "Орловская область",
+    "Temperature": -25,
+    "Latitude": 52.9687747,
+    "Longitude": 36.0694937
+  },
+  {
+    "Name": "Земетчино",
+    "State": "Пензенская область",
+    "Temperature": -28,
+    "Latitude": 53.4947753,
+    "Longitude": 42.618641
+  },
+  {
+    "Name": "Пенза",
+    "State": "Пензенская область",
+    "Temperature": -27,
+    "Latitude": 53.1937836,
+    "Longitude": 45.006741250609664
+  },
+  {
+    "Name": "Бисер",
+    "State": "Пермский край",
+    "Temperature": -35,
+    "Latitude": 58.5111907,
+    "Longitude": 58.8723444
+  },
+  {
+    "Name": "Ножовка",
+    "State": "Пермский край",
+    "Temperature": -34,
+    "Latitude": 57.09821555,
+    "Longitude": 54.73174039386015
+  },
+  {
+    "Name": "Пермь",
+    "State": "Пермский край",
+    "Temperature": -35,
+    "Latitude": 58.014965,
+    "Longitude": 56.246723
+  },
+  {
+    "Name": "Чердынь",
+    "State": "Пермский край",
+    "Temperature": -37,
+    "Latitude": 60.4027097,
+    "Longitude": 56.4785338
+  },
+  {
+    "Name": "Агзу",
+    "State": "Приморский край",
+    "Temperature": -28,
+    "Latitude": 47.5923483,
+    "Longitude": 138.3941354
+  },
+  {
+    "Name": "Анучино",
+    "State": "Приморский край",
+    "Temperature": -29,
+    "Latitude": 43.9656156,
+    "Longitude": 133.0606584
+  },
+  {
+    "Name": "Астраханка",
+    "State": "Приморский край",
+    "Temperature": -25,
+    "Latitude": 55.4802112,
+    "Longitude": 49.2622097
+  },
+  {
+    "Name": "Богополь",
+    "State": "Приморский край",
+    "Temperature": -20,
+    "Latitude": 44.2488751,
+    "Longitude": 135.4555708
+  },
+  {
+    "Name": "Владивосток",
+    "State": "Приморский край",
+    "Temperature": -22,
+    "Latitude": 43.1150678,
+    "Longitude": 131.8855768
+  },
+  {
+    "Name": "Дальнереченск",
+    "State": "Приморский край",
+    "Temperature": -28,
+    "Latitude": 45.9337195,
+    "Longitude": 133.7349056
+  },
+  {
+    "Name": "Кировский",
+    "State": "Приморский край",
+    "Temperature": -30,
+    "Latitude": 51.298489,
+    "Longitude": 36.685303
+  },
+  {
+    "Name": "Красный Яр",
+    "State": "Приморский край",
+    "Temperature": -32,
+    "Latitude": 55.029846,
+    "Longitude": 57.166683
+  },
+  {
+    "Name": "Маргаритово",
+    "State": "Приморский край",
+    "Temperature": -21,
+    "Latitude": 46.9286347,
+    "Longitude": 38.8719722
+  },
+  {
+    "Name": "Мельничное",
+    "State": "Приморский край",
+    "Temperature": -31,
+    "Latitude": 56.9243921,
+    "Longitude": 43.0612476
+  },
+  {
+    "Name": "Партизанск",
+    "State": "Приморский край",
+    "Temperature": -21,
+    "Latitude": 43.1406647,
+    "Longitude": 133.1433137
+  },
+  {
+    "Name": "Посьет",
+    "State": "Приморский край",
+    "Temperature": -18,
+    "Latitude": 42.6508123,
+    "Longitude": 130.8045834
+  },
+  {
+    "Name": "Преображение",
+    "State": "Приморский край",
+    "Temperature": -16,
+    "Latitude": 42.901529,
+    "Longitude": 133.8988366
+  },
+  {
+    "Name": "Рудная Пристань",
+    "State": "Приморский край",
+    "Temperature": -19,
+    "Latitude": 44.3630574,
+    "Longitude": 135.8197869
+  },
+  {
+    "Name": "Сосуново",
+    "State": "Приморский край",
+    "Temperature": -21,
+    "Latitude": 58.3113164,
+    "Longitude": 54.6916522
+  },
+  {
+    "Name": "Чугуевка",
+    "State": "Приморский край",
+    "Temperature": -30,
+    "Latitude": 44.1686667,
+    "Longitude": 133.8729678
+  },
+  {
+    "Name": "Великие Луки",
+    "State": "Псковская область",
+    "Temperature": -25,
+    "Latitude": 56.342361,
+    "Longitude": 30.527922
+  },
+  {
+    "Name": "Псков",
+    "State": "Псковская область",
+    "Temperature": -25,
+    "Latitude": 57.8173923,
+    "Longitude": 28.3343465
+  },
+  {
+    "Name": "Гигант",
+    "State": "Ростовская область",
+    "Temperature": -19,
+    "Latitude": 46.504826,
+    "Longitude": 41.342434
+  },
+  {
+    "Name": "Миллерово",
+    "State": "Ростовская область",
+    "Temperature": -22,
+    "Latitude": 48.9196264,
+    "Longitude": 40.391854
+  },
+  {
+    "Name": "Ростов-на-Дону",
+    "State": "Ростовская область",
+    "Temperature": -18,
+    "Latitude": 47.2216548,
+    "Longitude": 39.7096061
+  },
+  {
+    "Name": "Таганрог",
+    "State": "Ростовская область",
+    "Temperature": -17,
+    "Latitude": 47.2392184,
+    "Longitude": 38.87550310009352
+  },
+  {
+    "Name": "Рязань",
+    "State": "Рязанская область",
+    "Temperature": -25,
+    "Latitude": 54.6295687,
+    "Longitude": 39.7425039
+  },
+  {
+    "Name": "Самара",
+    "State": "Самарская область",
+    "Temperature": -27,
+    "Latitude": 53.2194648,
+    "Longitude": 50.2039316
+  },
+  {
+    "Name": "Александров Гай",
+    "State": "Саратовская область",
+    "Temperature": -26,
+    "Latitude": 50.14246,
+    "Longitude": 48.568436
+  },
+  {
+    "Name": "Балашов",
+    "State": "Саратовская область",
+    "Temperature": -25,
+    "Latitude": 51.5546717,
+    "Longitude": 43.1430732
+  },
+  {
+    "Name": "Саратов",
+    "State": "Саратовская область",
+    "Temperature": -24,
+    "Latitude": 51.530018,
+    "Longitude": 46.034683
+  },
+  {
+    "Name": "Алдан",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -41,
+    "Latitude": 58.608414,
+    "Longitude": 125.388222
+  },
+  {
+    "Name": "Амга",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 60.894218,
+    "Longitude": 131.97998
+  },
+  {
+    "Name": "Батамай",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -53,
+    "Latitude": 63.5263219,
+    "Longitude": 129.4186643
+  },
+  {
+    "Name": "Бердигястях",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 61.993218385313405,
+    "Longitude": 125.89126038331702
+  },
+  {
+    "Name": "Буяга",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 45.91400045,
+    "Longitude": 44.70788317461611
+  },
+  {
+    "Name": "Верхоянск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -58,
+    "Latitude": 67.5495068,
+    "Longitude": 133.3874618
+  },
+  {
+    "Name": "Вилюйск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 63.754082,
+    "Longitude": 121.626549
+  },
+  {
+    "Name": "Витим",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 56.6015917,
+    "Longitude": 115.4158334
+  },
+  {
+    "Name": "Джалинда",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -56,
+    "Latitude": 53.482464,
+    "Longitude": 123.901459
+  },
+  {
+    "Name": "Джарджан",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 68.7525327,
+    "Longitude": 125.9411716
+  },
+  {
+    "Name": "Джикимда",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -51,
+    "Latitude": 59.0356543,
+    "Longitude": 121.7660425
+  },
+  {
+    "Name": "Жиганск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 66.76564,
+    "Longitude": 123.3741
+  },
+  {
+    "Name": "Зырянка",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 65.733597,
+    "Longitude": 150.893326
+  },
+  {
+    "Name": "Исить",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 60.8133786,
+    "Longitude": 125.3228453
+  },
+  {
+    "Name": "Иэма",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -57,
+    "Latitude": 65.27299335000001,
+    "Longitude": 135.77348716625838
+  },
+  {
+    "Name": "Крест-Хальджай",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 62.8155722,
+    "Longitude": 134.516132
+  },
+  {
+    "Name": "Кюсюр",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 70.684967,
+    "Longitude": 127.361092
+  },
+  {
+    "Name": "Ленск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 60.7145488,
+    "Longitude": 114.9172123
+  },
+  {
+    "Name": "Мирный",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -48,
+    "Latitude": 62.5410457,
+    "Longitude": 113.978516
+  },
+  {
+    "Name": "Нагорный",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -40,
+    "Latitude": 52.0743269,
+    "Longitude": 35.6832075
+  },
+  {
+    "Name": "Нера",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -58,
+    "Latitude": 63.96169330954111,
+    "Longitude": 145.38959960581784
+  },
+  {
+    "Name": "Нюрба",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -53,
+    "Latitude": 63.286648,
+    "Longitude": 118.354149
+  },
+  {
+    "Name": "Оймякон",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -59,
+    "Latitude": 63.4629473,
+    "Longitude": 142.7869693
+  },
+  {
+    "Name": "Олекминск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -49,
+    "Latitude": 60.3729364,
+    "Longitude": 120.403496
+  },
+  {
+    "Name": "Оленек",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -55,
+    "Latitude": 69.0128038,
+    "Longitude": 117.7666487
+  },
+  {
+    "Name": "Охотский Перевоз",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 61.8769438,
+    "Longitude": 135.5262672
+  },
+  {
+    "Name": "Сангар",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 63.923618,
+    "Longitude": 127.466759
+  },
+  {
+    "Name": "Саскылах",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -53,
+    "Latitude": 71.9649533,
+    "Longitude": 114.0939433
+  },
+  {
+    "Name": "Среднеколымск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 67.455497,
+    "Longitude": 153.7071456
+  },
+  {
+    "Name": "Сунтар",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 62.157455,
+    "Longitude": 117.646332
+  },
+  {
+    "Name": "Сухана",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -58,
+    "Latitude": 68.73681678323726,
+    "Longitude": 117.64838329330848
+  },
+  {
+    "Name": "Токо",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -51,
+    "Latitude": 56.1224939,
+    "Longitude": 47.4080907
+  },
+  {
+    "Name": "Томмот",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 58.968536,
+    "Longitude": 126.266853
+  },
+  {
+    "Name": "Томпо",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 63.6291356,
+    "Longitude": 136.2050503
+  },
+  {
+    "Name": "Туой-Хая",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 62.5306999,
+    "Longitude": 111.2393993
+  },
+  {
+    "Name": "Тяня",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -50,
+    "Latitude": 59.0557376,
+    "Longitude": 119.7966626
+  },
+  {
+    "Name": "Усть-Мая",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 60.416439,
+    "Longitude": 134.536499
+  },
+  {
+    "Name": "Усть-Миль",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -51,
+    "Latitude": 59.6400678,
+    "Longitude": 133.1153574
+  },
+  {
+    "Name": "Усть-Мома",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -56,
+    "Latitude": 65.0610761,
+    "Longitude": 119.8456134
+  },
+  {
+    "Name": "Чульман",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -43,
+    "Latitude": 56.840408,
+    "Longitude": 124.904716
+  },
+  {
+    "Name": "Чурапча",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -54,
+    "Latitude": 61.999668,
+    "Longitude": 132.425201
+  },
+  {
+    "Name": "Шелагонцы",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -57,
+    "Latitude": 66.2486578,
+    "Longitude": 114.2875274
+  },
+  {
+    "Name": "Эйк",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 66.0354113,
+    "Longitude": 117.3995743
+  },
+  {
+    "Name": "Якутск",
+    "State": "Республика Саха (Якутия)",
+    "Temperature": -52,
+    "Latitude": 62.0274078,
+    "Longitude": 129.7319787
+  },
+  {
+    "Name": "Александровск- Сахалинский",
+    "State": "Сахалинская область",
+    "Temperature": -26,
+    "Latitude": 50.8974983,
+    "Longitude": 142.1591667
+  },
+  {
+    "Name": "Долинск",
+    "State": "Сахалинская область",
+    "Temperature": -23,
+    "Latitude": 47.3241456,
+    "Longitude": 142.7979361
+  },
+  {
+    "Name": "Корсаков",
+    "State": "Сахалинская область",
+    "Temperature": -19,
+    "Latitude": 46.632815,
+    "Longitude": 142.7810147
+  },
+  {
+    "Name": "Курильск",
+    "State": "Сахалинская область",
+    "Temperature": -15,
+    "Latitude": 45.2290413,
+    "Longitude": 147.8751845
+  },
+  {
+    "Name": "Макаров",
+    "State": "Сахалинская область",
+    "Temperature": -23,
+    "Latitude": 48.6242527,
+    "Longitude": 142.7814002
+  },
+  {
+    "Name": "Невельск",
+    "State": "Сахалинская область",
+    "Temperature": -16,
+    "Latitude": 46.6877802,
+    "Longitude": 141.8601144
+  },
+  {
+    "Name": "Ноглики",
+    "State": "Сахалинская область",
+    "Temperature": -30,
+    "Latitude": 51.7953617,
+    "Longitude": 143.1365077
+  },
+  {
+    "Name": "Оха",
+    "State": "Сахалинская область",
+    "Temperature": -29,
+    "Latitude": 53.5891992,
+    "Longitude": 142.9496845
+  },
+  {
+    "Name": "Погиби",
+    "State": "Сахалинская область",
+    "Temperature": -30,
+    "Latitude": 52.25167165998415,
+    "Longitude": 142.0537068190445
+  },
+  {
+    "Name": "Поронайск",
+    "State": "Сахалинская область",
+    "Temperature": -26,
+    "Latitude": 49.2216366,
+    "Longitude": 143.1015759
+  },
+  {
+    "Name": "Холмск",
+    "State": "Сахалинская область",
+    "Temperature": -17,
+    "Latitude": 47.0545875,
+    "Longitude": 142.0487125
+  },
+  {
+    "Name": "Южно-Курильск",
+    "State": "Сахалинская область",
+    "Temperature": -12,
+    "Latitude": 44.0270756,
+    "Longitude": 145.8613722
+  },
+  {
+    "Name": "Южно-Сахалинск",
+    "State": "Сахалинская область",
+    "Temperature": -21,
+    "Latitude": 46.9574273,
+    "Longitude": 142.727438
+  },
+  {
+    "Name": "Верхотурье",
+    "State": "Свердловская область",
+    "Temperature": -36,
+    "Latitude": 58.861702,
+    "Longitude": 60.809338
+  },
+  {
+    "Name": "Екатеринбург",
+    "State": "Свердловская область",
+    "Temperature": -32,
+    "Latitude": 56.839104,
+    "Longitude": 60.60825
+  },
+  {
+    "Name": "Ивдель",
+    "State": "Свердловская область",
+    "Temperature": -39,
+    "Latitude": 60.6973287,
+    "Longitude": 60.4172583
+  },
+  {
+    "Name": "Каменск-Уральский",
+    "State": "Свердловская область",
+    "Temperature": -35,
+    "Latitude": 56.415451,
+    "Longitude": 61.917797
+  },
+  {
+    "Name": "Туринск",
+    "State": "Свердловская область",
+    "Temperature": -36,
+    "Latitude": 58.0525487,
+    "Longitude": 63.6908787
+  },
+  {
+    "Name": "Шамары",
+    "State": "Свердловская область",
+    "Temperature": -36,
+    "Latitude": 57.3379188,
+    "Longitude": 58.2178388
+  },
+  {
+    "Name": "Владикавказ",
+    "State": "Республика Северная Осетия - Алания",
+    "Temperature": -14,
+    "Latitude": 43.024593,
+    "Longitude": 44.68211
+  },
+  {
+    "Name": "Вязьма",
+    "State": "Смоленская область",
+    "Temperature": -25,
+    "Latitude": 55.2103563,
+    "Longitude": 34.2995187
+  },
+  {
+    "Name": "Смоленск",
+    "State": "Смоленская область",
+    "Temperature": -23,
+    "Latitude": 54.77897005,
+    "Longitude": 32.04718121915615
+  },
+  {
+    "Name": "Арзгир",
+    "State": "Ставропольский край",
+    "Temperature": -20,
+    "Latitude": 45.369194,
+    "Longitude": 44.212685
+  },
+  {
+    "Name": "Кисловодск",
+    "State": "Ставропольский край",
+    "Temperature": -14,
+    "Latitude": 43.9055311,
+    "Longitude": 42.7157283
+  },
+  {
+    "Name": "Минеральные Воды",
+    "State": "Ставропольский край",
+    "Temperature": -18,
+    "Latitude": 44.2107377,
+    "Longitude": 43.134969
+  },
+  {
+    "Name": "Невинномысск",
+    "State": "Ставропольский край",
+    "Temperature": -17,
+    "Latitude": 44.6245814,
+    "Longitude": 41.9475941
+  },
+  {
+    "Name": "Ставрополь",
+    "State": "Ставропольский край",
+    "Temperature": -18,
+    "Latitude": 45.0433245,
+    "Longitude": 41.9690934
+  },
+  {
+    "Name": "Тамбов",
+    "State": "Тамбовская область",
+    "Temperature": -25,
+    "Latitude": 52.7216164,
+    "Longitude": 41.4523988
+  },
+  {
+    "Name": "Бугульма",
+    "State": "Республика Татарстан (Татарстан)",
+    "Temperature": -29,
+    "Latitude": 54.5384152,
+    "Longitude": 52.7955953
+  },
+  {
+    "Name": "Елабуга",
+    "State": "Республика Татарстан (Татарстан)",
+    "Temperature": -31,
+    "Latitude": 55.7577131,
+    "Longitude": 52.0539938
+  },
+  {
+    "Name": "Казань",
+    "State": "Республика Татарстан (Татарстан)",
+    "Temperature": -29,
+    "Latitude": 55.7823547,
+    "Longitude": 49.1242266
+  },
+  {
+    "Name": "Бежецк",
+    "State": "Тверская область",
+    "Temperature": -30,
+    "Latitude": 57.781357,
+    "Longitude": 36.692535
+  },
+  {
+    "Name": "Старица",
+    "State": "Тверская область",
+    "Temperature": -27,
+    "Latitude": 56.5081105,
+    "Longitude": 34.9314738
+  },
+  {
+    "Name": "Тверь",
+    "State": "Тверская область",
+    "Temperature": -27,
+    "Latitude": 56.858675,
+    "Longitude": 35.9208284
+  },
+  {
+    "Name": "Александровское",
+    "State": "Томская область",
+    "Temperature": -42,
+    "Latitude": 60.431446,
+    "Longitude": 77.865845
+  },
+  {
+    "Name": "Колпашево",
+    "State": "Томская область",
+    "Temperature": -42,
+    "Latitude": 58.313667,
+    "Longitude": 82.903557
+  },
+  {
+    "Name": "Средний Васюган",
+    "State": "Томская область",
+    "Temperature": -39,
+    "Latitude": 59.2228047,
+    "Longitude": 78.2318486
+  },
+  {
+    "Name": "Томск",
+    "State": "Томская область",
+    "Temperature": -39,
+    "Latitude": 56.4887526,
+    "Longitude": 84.9523434
+  },
+  {
+    "Name": "Усть-Озерное",
+    "State": "Томская область",
+    "Temperature": -43,
+    "Latitude": 58.9046306,
+    "Longitude": 87.7412907
+  },
+  {
+    "Name": "Тула",
+    "State": "Тульская область",
+    "Temperature": -24,
+    "Latitude": 54.1930321,
+    "Longitude": 37.61754
+  },
+  {
+    "Name": "Кызыл",
+    "State": "Республика Тыва",
+    "Temperature": -47,
+    "Latitude": 51.719079,
+    "Longitude": 94.4300679
+  },
+  {
+    "Name": "Демьянское",
+    "State": "Тюменская область",
+    "Temperature": -40,
+    "Latitude": 59.592312,
+    "Longitude": 69.32473
+  },
+  {
+    "Name": "Тобольск",
+    "State": "Тюменская область",
+    "Temperature": -39,
+    "Latitude": 58.1998048,
+    "Longitude": 68.2512924
+  },
+  {
+    "Name": "Тюмень",
+    "State": "Тюменская область",
+    "Temperature": -35,
+    "Latitude": 57.153534,
+    "Longitude": 65.542274
+  },
+  {
+    "Name": "Глазов",
+    "State": "Удмуртская Республика",
+    "Temperature": -34,
+    "Latitude": 58.1401196,
+    "Longitude": 52.6464388
+  },
+  {
+    "Name": "Ижевск",
+    "State": "Удмуртская Республика",
+    "Temperature": -31,
+    "Latitude": 56.86051745,
+    "Longitude": 53.197730742455306
+  },
+  {
+    "Name": "Сарапул",
+    "State": "Удмуртская Республика",
+    "Temperature": -31,
+    "Latitude": 56.4774374,
+    "Longitude": 53.8194777
+  },
+  {
+    "Name": "Сурское",
+    "State": "Ульяновская область",
+    "Temperature": -31,
+    "Latitude": 54.4800412,
+    "Longitude": 46.7234429
+  },
+  {
+    "Name": "Ульяновск",
+    "State": "Ульяновская область",
+    "Temperature": -33,
+    "Latitude": 54.3150278,
+    "Longitude": 48.403373
+  },
+  {
+    "Name": "Аян",
+    "State": "Хабаровский край",
+    "Temperature": -28,
+    "Latitude": 56.4609007,
+    "Longitude": 138.1817339
+  },
+  {
+    "Name": "Байдуков",
+    "State": "Хабаровский край",
+    "Temperature": -30,
+    "Latitude": 56.13827782106725,
+    "Longitude": 47.25785364395632
+  },
+  {
+    "Name": "Бикин",
+    "State": "Хабаровский край",
+    "Temperature": -30,
+    "Latitude": 46.8188381,
+    "Longitude": 134.2581318
+  },
+  {
+    "Name": "Вяземский",
+    "State": "Хабаровский край",
+    "Temperature": -29,
+    "Latitude": 47.533455,
+    "Longitude": 134.757874
+  },
+  {
+    "Name": "Гвасюги",
+    "State": "Хабаровский край",
+    "Temperature": -33,
+    "Latitude": 47.670811,
+    "Longitude": 136.183044
+  },
+  {
+    "Name": "Джаорэ",
+    "State": "Хабаровский край",
+    "Temperature": -30,
+    "Latitude": 52.67446,
+    "Longitude": 141.2575864
+  },
+  {
+    "Name": "Им. Полины Осипенко",
+    "State": "Хабаровский край",
+    "Temperature": -40,
+    "Latitude": 52.42387895,
+    "Longitude": 136.49520400987205
+  },
+  {
+    "Name": "Комсомольск-на- Амуре",
+    "State": "Хабаровский край",
+    "Temperature": -36,
+    "Latitude": 50.5497277,
+    "Longitude": 137.0099189
+  },
+  {
+    "Name": "Нижнетамбовское",
+    "State": "Хабаровский край",
+    "Temperature": -36,
+    "Latitude": 50.919815,
+    "Longitude": 138.19104
+  },
+  {
+    "Name": "Николаевск-на-Амуре",
+    "State": "Хабаровский край",
+    "Temperature": -33,
+    "Latitude": 53.138729,
+    "Longitude": 140.72493
+  },
+  {
+    "Name": "Охотск",
+    "State": "Хабаровский край",
+    "Temperature": -32,
+    "Latitude": 59.3619947,
+    "Longitude": 143.2146511
+  },
+  {
+    "Name": "Советская Гавань",
+    "State": "Хабаровский край",
+    "Temperature": -25,
+    "Latitude": 48.9663026,
+    "Longitude": 140.284958
+  },
+  {
+    "Name": "Софийский Прииск",
+    "State": "Хабаровский край",
+    "Temperature": -42,
+    "Latitude": 51.6958684,
+    "Longitude": 136.6370143
+  },
+  {
+    "Name": "Троицкое",
+    "State": "Хабаровский край",
+    "Temperature": -32,
+    "Latitude": 56.5701622,
+    "Longitude": 35.9200727
+  },
+  {
+    "Name": "Хабаровск",
+    "State": "Хабаровский край",
+    "Temperature": -29,
+    "Latitude": 48.4812568,
+    "Longitude": 135.0762968
+  },
+  {
+    "Name": "Чумикан",
+    "State": "Хабаровский край",
+    "Temperature": -32,
+    "Latitude": 54.6961817,
+    "Longitude": 135.2824292
+  },
+  {
+    "Name": "Абакан",
+    "State": "Республика Хакасия",
+    "Temperature": -37,
+    "Latitude": 53.72068,
+    "Longitude": 91.4406019
+  },
+  {
+    "Name": "Шира",
+    "State": "Республика Хакасия",
+    "Temperature": -36,
+    "Latitude": 54.48764,
+    "Longitude": 89.962891
+  },
+  {
+    "Name": "Березово",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -42,
+    "Latitude": 60.6696328,
+    "Longitude": 45.7334114
+  },
+  {
+    "Name": "Кондинское",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -39,
+    "Latitude": 59.651791,
+    "Longitude": 67.411819
+  },
+  {
+    "Name": "Леуши",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -37,
+    "Latitude": 59.62291,
+    "Longitude": 65.748077
+  },
+  {
+    "Name": "Октябрьское",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -41,
+    "Latitude": 54.9113412,
+    "Longitude": 56.6582957
+  },
+  {
+    "Name": "Сосьва",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -44,
+    "Latitude": 59.5762224,
+    "Longitude": 60.809299
+  },
+  {
+    "Name": "Сургут",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -42,
+    "Latitude": 61.254032,
+    "Longitude": 73.3964
+  },
+  {
+    "Name": "Угут",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -42,
+    "Latitude": 60.5079256,
+    "Longitude": 74.0492802
+  },
+  {
+    "Name": "Ханты-Мансийск",
+    "State": "Ханты-Мансийский автономный округ - Югра",
+    "Temperature": -41,
+    "Latitude": 61.0035254,
+    "Longitude": 69.0189684
+  },
+  {
+    "Name": "Верхнеуральск",
+    "State": "Челябинская область",
+    "Temperature": -35,
+    "Latitude": 53.8753392,
+    "Longitude": 59.2197592
+  },
+  {
+    "Name": "Нязепетровск",
+    "State": "Челябинская область",
+    "Temperature": -34,
+    "Latitude": 56.055508,
+    "Longitude": 59.598629
+  },
+  {
+    "Name": "Челябинск",
+    "State": "Челябинская область",
+    "Temperature": -32,
+    "Latitude": 55.1598408,
+    "Longitude": 61.4025547
+  },
+  {
+    "Name": "Грозный",
+    "State": "Чеченская Республика",
+    "Temperature": -17,
+    "Latitude": 43.3197031,
+    "Longitude": 45.6934308
+  },
+  {
+    "Name": "Порецкое",
+    "State": "Чувашская Республика - Чувашия",
+    "Temperature": -29,
+    "Latitude": 56.2688318,
+    "Longitude": 40.5284486
+  },
+  {
+    "Name": "Чебоксары",
+    "State": "Чувашская Республика - Чувашия",
+    "Temperature": -29,
+    "Latitude": 56.1307195,
+    "Longitude": 47.2449597
+  },
+  {
+    "Name": "Анадырь",
+    "State": "Чукотский автономный округ",
+    "Temperature": -39,
+    "Latitude": 64.7316875,
+    "Longitude": 177.5060925
+  },
+  {
+    "Name": "Березово",
+    "State": "Чукотский автономный округ",
+    "Temperature": -50,
+    "Latitude": 60.6696328,
+    "Longitude": 45.7334114
+  },
+  {
+    "Name": "Марково",
+    "State": "Чукотский автономный округ",
+    "Temperature": -47,
+    "Latitude": 56.464761,
+    "Longitude": 43.8970795
+  },
+  {
+    "Name": "Омолон",
+    "State": "Чукотский автономный округ",
+    "Temperature": -47,
+    "Latitude": 65.6259668,
+    "Longitude": 159.4984417
+  },
+  {
+    "Name": "Островное",
+    "State": "Чукотский автономный округ",
+    "Temperature": -50,
+    "Latitude": 55.1373913,
+    "Longitude": 21.6753304
+  },
+  {
+    "Name": "Усть-Олой",
+    "State": "Чукотский автономный округ",
+    "Temperature": -51,
+    "Latitude": 52.914308872320575,
+    "Longitude": 105.0790935236563
+  },
+  {
+    "Name": "Эньмувеем",
+    "State": "Чукотский автономный округ",
+    "Temperature": -48,
+    "Latitude": 65.9826193,
+    "Longitude": 174.4322576
+  },
+  {
+    "Name": "Марресаля",
+    "State": "Ямало-Ненецкий автономный округ",
+    "Temperature": -40,
+    "Latitude": 69.7132386,
+    "Longitude": 66.8119983
+  },
+  {
+    "Name": "Надым",
+    "State": "Ямало-Ненецкий автономный округ",
+    "Temperature": -45,
+    "Latitude": 65.5369941,
+    "Longitude": 72.5199792
+  },
+  {
+    "Name": "Салехард",
+    "State": "Ямало-Ненецкий автономный округ",
+    "Temperature": -43,
+    "Latitude": 66.5375387,
+    "Longitude": 66.6157469
+  },
+  {
+    "Name": "Тарко-Сале",
+    "State": "Ямало-Ненецкий автономный округ",
+    "Temperature": -47,
+    "Latitude": 64.9219991,
+    "Longitude": 77.779459
+  },
+  {
+    "Name": "Уренгой",
+    "State": "Ямало-Ненецкий автономный округ",
+    "Temperature": -48,
+    "Latitude": 65.9623488,
+    "Longitude": 78.3718646
+  },
+  {
+    "Name": "Ярославль",
+    "State": "Ярославская область",
+    "Temperature": -29,
+    "Latitude": 57.6263877,
+    "Longitude": 39.8933705
+  },
+  {
+    "Name": "Дебальцево",
+    "State": "Донецкая Народная Республика",
+    "Temperature": -22,
+    "Latitude": 47.3190637,
+    "Longitude": 39.6366067
+  },
+  {
+    "Name": "Донецк",
+    "State": "Донецкая Народная Республика",
+    "Temperature": -19,
+    "Latitude": 48.3382864,
+    "Longitude": 39.9509488
+  },
+  {
+    "Name": "Мариуполь",
+    "State": "Донецкая Народная Республика",
+    "Temperature": -16,
+    "Latitude": 54.2023091,
+    "Longitude": 45.9511935
+  },
+  {
+    "Name": "Запорожье",
+    "State": "Запорожская область",
+    "Temperature": -18,
+    "Latitude": 59.8442,
+    "Longitude": 32.360348
+  },
+  {
+    "Name": "Кирилловка",
+    "State": "Запорожская область",
+    "Temperature": -18,
+    "Latitude": 51.9466846,
+    "Longitude": 34.8466536
+  },
+  {
+    "Name": "Луганск",
+    "State": "Луганская Народная Республика",
+    "Temperature": -23,
+    "Latitude": 53.622169,
+    "Longitude": 77.599037
+  },
+  {
+    "Name": "Аскания-Нова",
+    "State": "Херсонская область",
+    "Temperature": -16,
+    "Latitude": 46.4511096,
+    "Longitude": 33.8685565
+  },
+  {
+    "Name": "Геническ",
+    "State": "Херсонская область",
+    "Temperature": -16,
+    "Latitude": 46.1661695,
+    "Longitude": 34.8088828
+  },
+  {
+    "Name": "Херсон",
+    "State": "Херсонская область",
+    "Temperature": -16,
+    "Latitude": 46.6401295,
+    "Longitude": 32.6143922
+  }
+]

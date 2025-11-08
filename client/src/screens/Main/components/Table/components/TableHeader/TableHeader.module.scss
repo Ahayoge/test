@@ -1,0 +1,22 @@
+@import '@styles/variable';
+
+.title {
+  color: $text_primary;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 130%;
+  flex: 1;
+  justify-content: flex-start;
+  padding: 12px 16px;
+  border-bottom: 1px solid $line_1;
+}
+
+.tableRow {
+  position: relative;
+  display: flex;
+  width: 100%;
+  color: $text_secondary;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 130%;
+}

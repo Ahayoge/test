@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Domain\InpadStoreServer.Infrastructure.Abstraction\InpadStoreServer.Infrastructure.Abstraction.csproj" />
+      <ProjectReference Include="..\..\Shared\InpadStoreServer.Common\InpadStoreServer.Common.csproj" />
+      <ProjectReference Include="..\InpadStoreServer.Services.RabbitMq\InpadStoreServer.Services.RabbitMq.csproj" />
+      <ProjectReference Include="..\InpadStoreServer.Services.Settings\InpadStoreServer.Services.Settings.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="MailKit" />
+    </ItemGroup>
+
+</Project>

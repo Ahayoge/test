@@ -1,0 +1,29 @@
+services:
+  inpadstore_server_porstgresql:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_NAME=postgres
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=2g5N5I2XjY3tXdo
+    ports:
+      - "45432:5432"
+    networks:
+      - shared_inpadstore_server
+    volumes:
+      - /var/lib/mysql/postgresql/data/:/var/lib/postgresql/data
+  
+  inpadstore_server_rabbitmq:
+    image: rabbitmq:management
+    restart: always
+    ports:
+      - "5672:5672"
+      - "5673:5673"
+      - "15672:15672"
+    networks:
+      - shared_inpadstore_server
+    volumes:
+      - /var/lib/mysql/rabbitmq:/var/lib/rabbitmq
+  
+networks:
+  shared_inpadstore_server:
+    driver: bridge

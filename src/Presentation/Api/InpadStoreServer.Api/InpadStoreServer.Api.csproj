@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+      <DocumentationFile>api.xml</DocumentationFile>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <DocumentationFile>api.xml</DocumentationFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Asp.Versioning.Mvc.ApiExplorer" />
+        <PackageReference Include="IdentityServer4.AccessTokenValidation" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Scalar.AspNetCore" />
+        <PackageReference Include="Serilog" />
+        <PackageReference Include="Serilog.Enrichers.CorrelationId" />
+        <PackageReference Include="Swashbuckle.AspNetCore" />
+        <PackageReference Include="Swashbuckle.AspNetCore.Annotations" />
+        <PackageReference Include="Swashbuckle.AspNetCore.Filters" />
+        <PackageReference Include="Swashbuckle.AspNetCore.Newtonsoft" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\..\Application\InpadStoreServer.Application\InpadStoreServer.Application.csproj" />
+      <ProjectReference Include="..\..\..\Application\InpadStoreServer.UseCases\InpadStoreServer.UseCases.csproj" />
+      <ProjectReference Include="..\..\..\Domain\InpadStoreServer.Infrastructure.Abstraction\InpadStoreServer.Infrastructure.Abstraction.csproj" />
+      <ProjectReference Include="..\..\..\Infrastructure\InpadStoreServer.Context\InpadStoreServer.Context.csproj" />
+      <ProjectReference Include="..\..\..\Infrastructure\Migrations\InpadStoreServer.Context.Migrations.PgSql\InpadStoreServer.Context.Migrations.PgSql.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.Cache\InpadStoreServer.Services.Cache.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.EmailSender\InpadStoreServer.Services.EmailSender.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.FileStorage\InpadStoreServer.Services.FileStorage.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.Logger\InpadStoreServer.Services.Logger.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.RabbitMq\InpadStoreServer.Services.RabbitMq.csproj" />
+      <ProjectReference Include="..\..\..\Services\InpadStoreServer.Services.Settings\InpadStoreServer.Services.Settings.csproj" />
+      <ProjectReference Include="..\..\..\Shared\InpadStoreServer.Common\InpadStoreServer.Common.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include="..\..\..\..\.dockerignore">
+        <Link>.dockerignore</Link>
+      </Content>
+      <Content Update="Resources\Consumers.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <Content Update="Resources\MaxMismatchFactors.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <Content Update="Resources\Regions.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <Content Update="Resources\SP7.13.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+        <Content Update="Resources\WarmRegions.json">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+
+</Project>

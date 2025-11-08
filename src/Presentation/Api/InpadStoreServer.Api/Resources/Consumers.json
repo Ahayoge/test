@@ -1,0 +1,572 @@
+﻿[
+  {
+    "Name": "Обычные квартиры (с эл. плитами)",
+    "InstalledCapacityPerUnit": 10,
+    "Cosj": 0.98,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Apartment",
+    "ConsumerGroup": "LivingHouseV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Обычные квартиры (с эл. плитами), с кондиционерами",
+    "InstalledCapacityPerUnit": 10,
+    "Cosj": 0.93,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Apartment",
+    "ConsumerGroup": "LivingHouseV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Квартиры повышенной комфортности (с эл. плитами)",
+    "InstalledCapacityPerUnit": 11,
+    "Cosj": 0.98,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Apartment",
+    "ConsumerGroup": "LivingHouseV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Квартиры повышенной комфортности (с эл. плитами), с кондиционерами",
+    "InstalledCapacityPerUnit": 11,
+    "Cosj": 0.93,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Apartment",
+    "ConsumerGroup": "LivingHouseV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Слаботочные потребители",
+    "InstalledCapacityPerUnit": 3,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Розеточные сети",
+    "InstalledCapacityPerUnit": 3,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Встроенные помещения (БКТ), при площади меньше 100 м2",
+    "InstalledCapacityPerUnit": 15,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "ManagementEstablishment",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Встроенные помещения (БКТ), при площади больше 100 м2",
+    "InstalledCapacityPerUnit": 0.2,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "ManagementEstablishment",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Слаботочные потребители СПЗ СС",
+    "InstalledCapacityPerUnit": 3,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "OnePpu"
+  },
+  {
+    "Name": "Общеобменная вентиляция, небольших объектов",
+    "InstalledCapacityPerUnit": 5,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобменная вентиляция, не высотных зданий (до 75 м)",
+    "InstalledCapacityPerUnit": 10,
+    "Cosj": 0.8,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобменная вентиляция, высотных зданий (до 100 м)",
+    "InstalledCapacityPerUnit": 25,
+    "Cosj": 0.8,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобменная вентиляция, уникальных зданий (до 200 м)",
+    "InstalledCapacityPerUnit": 35,
+    "Cosj": 0.8,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Лифты ПП",
+    "InstalledCapacityPerUnit": 20,
+    "Cosj": 0.65,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Elevator",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "OnePpu"
+  },
+  {
+    "Name": "Лифты",
+    "InstalledCapacityPerUnit": 20,
+    "Cosj": 0.65,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Elevator",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Электрические тепловые завесы (на ТЭНах)",
+    "InstalledCapacityPerUnit": 10,
+    "Cosj": 0.98,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Щит наружного освещения",
+    "InstalledCapacityPerUnit": 15,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Отопление электрощитовых",
+    "InstalledCapacityPerUnit": 4,
+    "Cosj": 0.98,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Насосная станция, не высоттных зданий (до 75 м)",
+    "InstalledCapacityPerUnit": 15,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Насосная станция, высотных зданий (до 100 м)",
+    "InstalledCapacityPerUnit": 20,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Насосная станция, уникальных зданий (до 200 м)",
+    "InstalledCapacityPerUnit": 40,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Водяные тепловые завесы",
+    "InstalledCapacityPerUnit": 1,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Освещение",
+    "InstalledCapacityPerUnit": 15,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "ИТП, не высоттных зданий (до 75 м)",
+    "InstalledCapacityPerUnit": 10,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "ИТП, высотных зданий (до 100 м)",
+    "InstalledCapacityPerUnit": 20,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "ИТП, уникальных зданий (до 200 м)",
+    "InstalledCapacityPerUnit": 30,
+    "Cosj": 0.75,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Ворота в паркинг",
+    "InstalledCapacityPerUnit": 5,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "One"
+  },
+  {
+    "Name": "Щит аварийного освещения",
+    "InstalledCapacityPerUnit": 5,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "шт",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "OnePpu"
+  },
+  {
+    "Name": "Щит рабочего освещения",
+    "InstalledCapacityPerUnit": 3,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Щит фасадного освещения",
+    "InstalledCapacityPerUnit": 3,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "корпус",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Unknown",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Полностью электрифицированные с числом посадочных мест: до 400",
+    "InstalledCapacityPerUnit": 1.04,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Полностью электрифицированные с числом посадочных мест: св. 400 до 1000",
+    "InstalledCapacityPerUnit": 0.86,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Полностью электрифицированные с числом посадочных мест: св. 1000",
+    "InstalledCapacityPerUnit": 0.75,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Частично электрифицированные (с плитами на газообразном топливе) с числом посадочных мест: до 400",
+    "InstalledCapacityPerUnit": 0.81,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Частично электрифицированные (с плитами на газообразном топливе) с числом посадочных мест: св. 400 до 1000",
+    "InstalledCapacityPerUnit": 0.69,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Предприятия общественного питания. Частично электрифицированные (с плитами на газообразном топливе) с числом посадочных мест: св. 1000",
+    "InstalledCapacityPerUnit": 0.56,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "PublicCateringV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Продовольственные магазины. Без кондиционирования воздуха",
+    "InstalledCapacityPerUnit": 0.23,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 торгового зала",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "TradingCompanyV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Продовольственные магазины. С кондиционирования воздуха",
+    "InstalledCapacityPerUnit": 0.25,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 торгового зала",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "TradingCompanyV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Промтоварные магазины. Без кондиционирования воздуха",
+    "InstalledCapacityPerUnit": 0.14,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 торгового зала",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "TradingCompanyV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Промтоварные магазины. С кондиционирования воздуха",
+    "InstalledCapacityPerUnit": 0.16,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 торгового зала",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "TradingCompanyV1",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. С электрофицированными столовыми и спортзалами",
+    "InstalledCapacityPerUnit": 0.25,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. Без электрофицированными столовым, со спортзалами",
+    "InstalledCapacityPerUnit": 0.17,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. С буфетами, без спортзалов",
+    "InstalledCapacityPerUnit": 0.17,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. Без буфетов и спортзалов",
+    "InstalledCapacityPerUnit": 0.15,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. Профессионально-технические училища со столовыми",
+    "InstalledCapacityPerUnit": 0.46,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Общеобразовательный школы. Дествие ясли-сады",
+    "InstalledCapacityPerUnit": 0.46,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "1 учащегося",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "GeneralSchool",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Кинотеатры и киноконцертные залы. С кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.14,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Cinema",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Кинотеатры и киноконцертные залы. Без кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.12,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Cinema",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Кинотеатры и киноконцертные залы. Клубы",
+    "InstalledCapacityPerUnit": 0.46,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Cinema",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Кинотеатры и киноконцертные залы. Парикмахерские",
+    "InstalledCapacityPerUnit": 0.15,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "рабочее место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Cinema",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Здания или помещения учреждений управления, проектных и кострукторских организаций. С кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.054,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 общей площади",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "ManagementEstablishment",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Здания или помещения учреждений управления, проектных и кострукторских организаций. Без кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.043,
+    "Cosj": 0.95,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 общей площади",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "ManagementEstablishment",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Гостиницы. С кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.46,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Hostel",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Гостиницы. Без кондиционированием воздуха",
+    "InstalledCapacityPerUnit": 0.34,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Hostel",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Гостиницы. Дома отдыха и пансионаты без кондиционирования воздуха",
+    "InstalledCapacityPerUnit": 0.36,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "место",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Hostel",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Гостиницы. Фабрики химчистки и прачечные самообслуживания",
+    "InstalledCapacityPerUnit": 0.075,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "кг вещей",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Hostel",
+    "ConsumerCategory": "Two"
+  },
+  {
+    "Name": "Гостиницы. Детские лагеря",
+    "InstalledCapacityPerUnit": 0.023,
+    "Cosj": 0.85,
+    "PowerMeasureUnit": "кВт",
+    "QuantityMeasureUnit": "м2 жилых помещений",
+    "ConsumerType": "Other",
+    "ConsumerGroup": "Hostel",
+    "ConsumerCategory": "Two"
+  }
+]

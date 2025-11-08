@@ -1,0 +1,33 @@
+@import '@styles/variable';
+
+.bread_crumbs {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 37.34px;;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+
+  .label {
+    color: $text_tertiary;
+  }
+
+  .icon {
+    color: $text_tertiary;
+  }
+
+  &:hover {
+    .icon {
+      color: $secondary;
+    }
+
+    .label {
+      color: $secondary
+    }
+  }
+}

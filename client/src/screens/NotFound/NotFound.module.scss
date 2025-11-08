@@ -1,0 +1,29 @@
+@import "@styles/variable";
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  height: 90vh;
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 273px;
+
+    .status {
+      color: $primary;
+      font-size: 96px;
+      font-weight: 600;
+      line-height: 96px;
+    }
+
+    .button {
+      width: 225px;
+    }
+  }
+}

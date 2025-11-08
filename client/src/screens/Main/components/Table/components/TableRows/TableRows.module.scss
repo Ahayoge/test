@@ -1,0 +1,69 @@
+@import '@styles/variable';
+
+.modal {
+  width: 952px;
+}
+
+.options_hidden {
+  visibility: hidden;
+}
+
+.options {
+  visibility: visible;
+}
+
+.rows {
+  color: $text_secondary;
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  top: 4px;
+  right: 20px;
+  cursor: pointer;
+  position: absolute;
+}
+
+.delete_container {
+  display: flex;
+}
+
+.edit_container {
+  display: flex;
+}
+
+.delete_modal {
+  width: 705px;
+  height: 338px;
+}
+
+.dropdown {
+  width: 200px;
+  top: 38px;
+  left: -163px;
+  position: absolute;
+  border: 1px solid $line_1;
+  padding: 12px 0;
+  background-color: $background;
+  z-index: 1;
+  border-radius: 12px;
+}
+
+.points {
+  padding: 8px 9.5px;
+  //background-color: $background;
+}
+
+.actions_container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+
+  &:hover {
+    background-color: $lite;
+  }
+}

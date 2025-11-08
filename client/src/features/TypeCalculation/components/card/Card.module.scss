@@ -1,0 +1,37 @@
+@import '@styles/extends';
+@import '@styles/variable';
+
+.card {
+  @extend %-flex-center-vertical-block;
+  border: 1px solid $line_1;
+  border-radius: 6px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  .icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .description {
+    color: $text_secondary;
+    width: 220px;
+    text-align: center;
+  }
+
+  .textBlock {
+    @extend %-flex-center-vertical-block;
+    margin-top: 12px;
+    gap: 20px;
+  }
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}

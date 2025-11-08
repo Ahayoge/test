@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Domain\InpadStoreServer.Infrastructure.Abstraction\InpadStoreServer.Infrastructure.Abstraction.csproj" />
+      <ProjectReference Include="..\InpadStoreServer.Services.Settings\InpadStoreServer.Services.Settings.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="YandexDisk.Client" />
+    </ItemGroup>
+
+</Project>

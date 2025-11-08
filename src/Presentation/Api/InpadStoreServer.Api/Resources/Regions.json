@@ -1,0 +1,338 @@
+﻿[
+  {
+    "Name": "Центральный федеральный округ",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Белгородская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Брянская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Владимирская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Воронежская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Ивановская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Калужская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Костромская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Курская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Липецкая область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Орловская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Рязанская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Смоленская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Тамбовская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Тверская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Тульская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Ярославская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "г.Москва. Московская область",
+    "CorrectionFactor": 0.81
+  },
+  {
+    "Name": "Северо-Западный федеральный округ: Республика Карелия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Вологодская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Калининградская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ленинградская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Псковская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Новгородская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Мурманская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "г.Санкт-Петербург",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ненецкий автономный округ",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Коми",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Архангельская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Южный федеральный округ: Республика Адыгея (Адыгея)",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Калмыкия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Крым",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Краснодарский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Астраханская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Волгоградская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ростовская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "г.Севастополь",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Северо-Кавказский федеральный округ: Республика Дагестан",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Ингушетия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Кабардино-Балкарская Республика",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Карачаево-Черкесская Республика",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Северная Осетия - Алания",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Чеченская Республика",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ставропольский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Приволжский федеральный округ: Республика Марий Эл",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Мордовия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Татарстан (Татарстан)",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Удмуртская Республика",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Чувашская Республика - Чувашия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Пермский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Кировская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Оренбургская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Пензенская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Самарская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Саратовская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ульяновская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Башкортостан",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Нижегородская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Уральский федеральный округ: Курганская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Свердловская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Тюменская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Челябинская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ханты-Мансийский автономный округ - Югра",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Ямало-Ненецкий автономный округ",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Сибирский федеральный округ: Республика Алтай",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Тыва",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Хакасия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Алтайский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Красноярский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Иркутская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Кемеровская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Новосибирская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Омская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Томская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Дальневосточный федеральный округ: Республика Бурятия",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Республика Саха (Якутия)",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Забайкальский край, Камчатский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Приморский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Хабаровский край",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Амурская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Магаданская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Сахалинская область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Еврейская автономная область",
+    "CorrectionFactor": 0.91
+  },
+  {
+    "Name": "Чукотский автономный округ",
+    "CorrectionFactor": 0.91
+  }
+]

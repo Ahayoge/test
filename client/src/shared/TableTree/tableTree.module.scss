@@ -1,0 +1,77 @@
+@import '@styles/variable';
+
+.tableContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 56px;
+}
+
+.table {
+  display: flex;
+  overflow: inherit;
+  flex-direction: column;
+  width: 100%;
+}
+
+.tableHeader {
+  display: flex;
+  position: sticky;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid $line_1;
+  color: $text_primary;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 130%;
+}
+
+.tableRow {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tableCellParent {
+  position: relative;
+  flex: 1;
+  padding: 10px;
+  text-align: left;
+  background: #f6f9fb;
+  border-bottom: 1px solid #ccc;
+}
+
+.tableRowChild {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid $line_1;
+}
+
+.tableCell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  text-align: left;
+}
+
+.tableCell:nth-child(1) {
+  width: 200px;
+}
+
+.tableCell:nth-child(2) {
+  width: 200px;
+}
+
+.tableCell:nth-child(3) {
+  width: 200px;
+}
+
+.tableCell:nth-child(4) {
+  width: 100px;
+}
+
+.tableCell:nth-child(5) {
+  width: 300px;
+}

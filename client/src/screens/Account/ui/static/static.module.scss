@@ -1,0 +1,17 @@
+@import "@styles/variable";
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  .info {
+    display: flex;
+    gap: 12px;
+
+    .key {
+      width: 160px;
+      color: $text_secondary
+    }
+  }
+}

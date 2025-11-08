@@ -1,0 +1,20 @@
+.content {
+  overflow: hidden;
+}
+
+.visible {
+  overflow: visible;
+}
+
+.hidden {
+  overflow: hidden !important;
+}
+
+.resolved {
+  max-height: 10000px !important;
+  opacity: 1 !important;
+}
+
+.auto {
+  overflow: auto !important;
+}

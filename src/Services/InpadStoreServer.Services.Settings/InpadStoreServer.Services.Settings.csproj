@@ -1,0 +1,5 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+      <ProjectReference Include="..\..\Shared\InpadStoreServer.Common\InpadStoreServer.Common.csproj" />
+    </ItemGroup>
+</Project>

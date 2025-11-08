@@ -1,0 +1,48 @@
+services: 
+  inpadstore_server_porstgresql:
+    container_name: postgresql
+    image: postgres:15-alpine
+    
+  inpadstore_server_rabbitmq:
+    container_name: rabbitmq
+    image: rabbitmq:management
+    
+  inpadstore_nginx:
+    image: power-inpad-store-nginx:latest
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+    container_name: nginx
+    depends_on:
+      - inpadstore_server_api
+      - inpadstore_client
+  
+  inpadstore_server_worker:
+    image: power-inpad-store-worker:latest
+    build:
+      context: .
+      dockerfile: src/Presentation/Worker/InpadStoreServer.Worker/Dockerfile
+    container_name: worker
+    restart: always
+    depends_on:
+      - inpadstore_server_api
+  
+  inpadstore_server_api:
+    image: power-inpad-store-api:latest
+    build:
+      context: .
+      dockerfile: src/Presentation/Api/InpadStoreServer.Api/Dockerfile
+    container_name: api
+    restart: always
+    depends_on:
+      - inpadstore_server_porstgresql
+      - inpadstore_server_rabbitmq
+  
+  inpadstore_client:
+    image: power-inpad-store-client:latest
+    build:
+      context: client
+      dockerfile: Dockerfile
+    container_name: client
+    depends_on:
+      - inpadstore_server_api

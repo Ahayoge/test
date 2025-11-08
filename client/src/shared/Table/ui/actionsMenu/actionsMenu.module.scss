@@ -1,0 +1,63 @@
+@import "@styles/variable";
+
+.menu {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+  position: absolute;
+}
+
+.trigger {
+  cursor: pointer;
+}
+
+.dropdown {
+  width: 200px;
+  top: 38px;
+  left: -163px;
+  position: absolute;
+  border: 1px solid $line_1;
+  padding: 12px 0;
+  background-color: $background;
+  z-index: 1;
+  border-radius: 12px;
+}
+
+.pointsContainer {
+  padding:  6px;
+}
+
+.points {
+  width: 31px;
+  height: 31px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+
+  &:hover {
+    background-color: #d6dfe3;
+  }
+}
+
+.actionItem {
+  padding: 8px 24px 8px 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  .svg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+  }
+
+  &:hover {
+    background-color: $lite;
+  }
+}

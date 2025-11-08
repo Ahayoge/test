@@ -1,0 +1,6 @@
+﻿using InpadStoreServer.Application.Abstraction.Messaging;
+using InpadStoreServer.UseCases.HotWaterSupplyConsumers.Models;
+
+namespace InpadStoreServer.UseCases.HotWaterSupplyConsumers.Commands.AddHotWaterSupplyConsumer;
+
+public sealed record AddHotWaterSupplyConsumerCommand(AddHotWaterSupplyConsumerModel Model) : ICommand<HotWaterSupplyConsumerModel>;

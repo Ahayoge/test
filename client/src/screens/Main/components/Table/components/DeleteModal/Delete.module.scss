@@ -1,0 +1,40 @@
+@import '../../../../../../styles/variable';
+
+.title_modal {
+  display: flex;
+  justify-content: space-between;
+  padding: 32px 24px 32px 40px;
+  border-bottom: 1px solid $line_1;
+}
+
+.close_icon {
+  cursor: pointer;
+}
+
+.content_container {
+  padding: 32px 40px;
+}
+
+.content_1 {
+  color: $text_secondary;
+  margin-bottom: 20px;
+}
+
+.content {
+  color: $text_secondary;
+}
+
+.button_container {
+  display: flex;
+  gap: 8px;
+  padding: 32px 40px;
+  border-top: 1px solid $line_1;
+}
+
+.button_modal_delete {
+  width: 119px;
+}
+
+.button_modal_close {
+  width: 133px;
+}

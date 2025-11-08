@@ -1,0 +1,52 @@
+services:
+  inpadstore_server_porstgresql:
+    environment:
+      - POSTGRES_NAME=postgres
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=2g5N5I2XjY3tXdo
+    ports:
+      - "45432:5432"
+    networks:
+      - shared_inpadstore_server
+    volumes:
+      - ~/.inpadstore_server/postgresql/data/:/var/lib/postgresql/data
+  
+  inpadstore_server_rabbitmq:
+    ports:
+      - "5672:5672"
+      - "5673:5673"
+      - "15672:15672"
+    networks:
+      - shared_inpadstore_server
+    volumes:
+      - ./rabbitmq:/var/lib/rabbitmq
+  
+  inpadstore_nginx:
+    networks:
+      - shared_inpadstore_server
+    ports:
+      - "80:80"
+  
+  inpadstore_server_worker:
+    networks:
+      - shared_inpadstore_server
+    env_file:
+      - env.worker
+  
+  inpadstore_server_api:
+    ports:
+      - "10000:8080"
+    networks:
+      - shared_inpadstore_server
+    env_file:
+      - env.api
+  
+  inpadstore_client:
+    ports:
+      - "3005:80"
+    networks:
+      - shared_inpadstore_server
+
+networks:
+  shared_inpadstore_server:
+    driver: bridge

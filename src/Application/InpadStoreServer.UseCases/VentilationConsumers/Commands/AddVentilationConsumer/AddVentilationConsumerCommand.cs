@@ -1,0 +1,6 @@
+﻿using InpadStoreServer.Application.Abstraction.Messaging;
+using InpadStoreServer.UseCases.VentilationConsumers.Models;
+
+namespace InpadStoreServer.UseCases.VentilationConsumers.Commands.AddVentilationConsumer;
+
+public sealed record AddVentilationConsumerCommand(AddVentilationConsumerModel Model) : ICommand<VentilationConsumerModel>;

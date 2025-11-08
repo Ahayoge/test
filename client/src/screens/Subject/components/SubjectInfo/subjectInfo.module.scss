@@ -1,0 +1,79 @@
+@import '@styles/variable';
+
+.infoMainBlock {
+  width: 708px;
+  display: flex;
+  flex-direction: column;
+
+  h1 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 28px;
+  }
+
+  .infoBlock {
+    margin-top: 12px;
+    display: flex;
+    width: 708px;
+    height: 63px;
+    gap: 10px;
+
+    .block {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      height: 100%;
+      width: 50%;
+
+      div {
+        display: flex;
+        min-width: 278px;
+        height: 18px;
+
+        p {
+          width: 30%;
+          color: $text_secondary;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 130%;
+        }
+
+        span {
+          width: 70%;
+          font-weight: 400;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          font-size: 14px;
+          line-height: 130%;
+        }
+      }
+    }
+  }
+}
+
+.title_container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  height: 48px;
+
+  .typography {
+    color: $primary;
+    text-align: center;
+  }
+
+  .arrow_icon_box {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+

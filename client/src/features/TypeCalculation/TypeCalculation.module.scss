@@ -1,0 +1,27 @@
+@import "@styles/extends";
+@import '@styles/variable';
+
+.typeCalculation {
+  @extend %-flex-center-vertical-block;
+  height: 80vh;
+  gap: 30px;
+
+  .description {
+    color: $text_secondary;
+    width: 370px;
+    text-align: center;
+  }
+
+  .cardsBlock {
+    display: flex;
+    gap: 40px;
+  }
+}
+
+.cardContainer {
+  width: 300px;
+}
+
+.cardWarm {
+  opacity: 0.5;
+}

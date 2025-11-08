@@ -1,0 +1,70 @@
+﻿[
+  {
+    "Name": "Неизвестно",
+    "ConsumerGroup": "Unknown"
+  },
+  {
+    "Name": "Жилые дома с плитами (электрическими)",
+    "ConsumerGroup": "LivingHouseV1"
+  },
+  {
+    "Name": "Жилые дома с плитами (на твердом газообразном топливе)",
+    "ConsumerGroup": "LivingHouseV2"
+  },
+  {
+    "Name": "Предприятия общественного питания (столовых)",
+    "ConsumerGroup": "PublicCateringV1"
+  },
+  {
+    "Name": "Предприятия общественного питания (ресторанов, кафе)",
+    "ConsumerGroup": "PublicCateringV2"
+  },
+  {
+    "Name": "Средние учебные заведения, библиотеки",
+    "ConsumerGroup": "MiddleSchool"
+  },
+  {
+    "Name": "Общеобразовательные школы, профессионально-технические училища",
+    "ConsumerGroup": "GeneralSchool"
+  },
+  {
+    "Name": "Организация и учреждения управления, проектные конструкторские организации, учреждения финансирования и кредитования",
+    "ConsumerGroup": "ManagementEstablishment"
+  },
+  {
+    "Name": "Предприятия торговли (односменных)",
+    "ConsumerGroup": "TradingCompanyV1"
+  },
+  {
+    "Name": "Предприятия торговли (полуторасменных, двухсменных)",
+    "ConsumerGroup": "TradingCompanyV2"
+  },
+  {
+    "Name": "Гостиницы",
+    "ConsumerGroup": "Hostel"
+  },
+  {
+    "Name": "Парикмахерские",
+    "ConsumerGroup": "Barbershop"
+  },
+  {
+    "Name": "Детские ясель сады",
+    "ConsumerGroup": "Kindergarten"
+  },
+  {
+    "Name": "Поликлиники",
+    "ConsumerGroup": "Hospital"
+  },
+  {
+    "Name": "Ателье и комбинаты бытового обслуживания",
+    "ConsumerGroup": "Atelier"
+  },
+  {
+    "Name": "Предприятия коммунального обслуживания",
+    "ConsumerGroup": "PublicUtilityCompany"
+  },
+  {
+    "Name": "Кинотеатры",
+    "ConsumerGroup": "Cinema"
+  }
+]

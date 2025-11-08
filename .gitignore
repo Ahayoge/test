@@ -1,0 +1,87 @@
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+nupkg/
+
+# Visual Studio Code
+.vscode
+
+# Visual Studio
+.vs
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+!Luna.User
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+/src/dev.env
+/docs/~$ndo Identity Server Public API.docx
+/src/Output-Build.txt
+**/artifacts/
+# Logs
+*.log
+rabbitmq
+wiki.md
+
+.docker/
+.idea/
+src/Presentation/Api/InpadStoreServer.Api/appsettings.Development.json
+src/Presentation/Worker/InpadStoreServer.Worker/appsettings.Development.json
+src/Presentation/Worker/InpadStoreServer.Worker/appsettings.Production.json
+src/Presentation/Api/InpadStoreServer.Api/Reports
+src/Presentation/Api/InpadStoreServer.Api/api.xml
+global.json
+env.*
+.env*
+
+
+#client
+client/src/static/api/powerInpadStore.yml
+# Logs
+**logs
+**.log
+**npm-debug.log*
+**yarn-debug.log*
+**yarn-error.log*
+**pnpm-debug.log*
+**lerna-debug.log*
+**.env.development
+**.env.production
+
+**node_modules
+**dist
+**dist-ssr
+**.local
+
+# Editor directories and files
+**.vscode/*
+**!.vscode/extensions.json
+**.idea
+**.DS_Store
+***.suo
+**.ntvs*
+**.njsproj
+**.sln
+**.sw?
+
+# cypress
+client/cypress/screenshots

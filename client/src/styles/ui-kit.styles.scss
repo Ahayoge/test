@@ -1,0 +1,202 @@
+@import 'variable';
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-form {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.input--error {
+  position: absolute;
+  bottom: -25px;
+}
+
+.text-input {
+  padding: 12px 40px 12px 24px;
+  outline: none;
+  background: $white;
+  font-size: 14px;
+  line-height: 20px;
+  color: $text-primary;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px $line_2;
+  border: none;
+}
+
+.text-input::-webkit-input-placeholder {
+  color: $text_tertiary;
+  opacity: 1;
+}
+
+.text-input:-moz-placeholder {
+  color: $text_tertiary;
+  opacity: 1;
+}
+
+.text-input::-moz-placeholder {
+  color: $text_tertiary;
+  opacity: 1;
+}
+
+.text-input:-ms-input-placeholder {
+  color: $text_tertiary;
+  opacity: 1;
+}
+
+.text-input:disabled {
+  background: $background;
+  color: $text-disabled;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.text-input:focus {
+  box-shadow: inset 0 0 0 2px $primary;
+}
+
+.text-input[data-size='small'] {
+  padding: 9px 12px;
+}
+
+.text-input[data-size='smallest'] {
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.text-input[data-error='true'] {
+  box-shadow: inset 0 0 0 2px $error;
+  color: $error;
+}
+
+.text-input::-webkit-outer-spin-button,
+.text-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.text-input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.button {
+  padding: 12px 24px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  outline: none;
+  border: none;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+.button span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button[data-loading='true'] {
+  cursor: not-allowed;
+}
+
+.button div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.button[data-loading='true'] div {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.button[data-loading='true'] svg {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.button[data-loading='true']::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  border: 4px solid transparent;
+  border-top-color: $white;
+  border-radius: 50%;
+  animation: button-loading-spinner 1s ease infinite;
+}
+
+.button[data-theme='primary'] {
+  background: $primary;
+  color: $white;
+}
+
+.button[data-theme='primary']:hover {
+  background: $secondary;
+}
+
+.button[data-theme='secondary'] {
+  background: $white;
+  color: $primary;
+  border: 1px solid $primary;
+}
+
+.button[data-theme='secondary']:hover {
+  color: $secondary;
+  border: 1px solid $secondary;
+}
+
+.button[data-theme='gray'] {
+  background: $background;
+}
+
+.button[data-size='small'] {
+  padding: 8px 31px;
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+}
+
+.button[data-size='default'] {
+  padding: 13px 60px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.button:disabled {
+  background: $text-disabled !important;
+  color: $text-light;
+  cursor: not-allowed;
+}
+
+@keyframes button-loading-spinner {
+  from {
+    transform: rotate(0turn);
+  }
+
+  to {
+    transform: rotate(1turn);
+  }
+}

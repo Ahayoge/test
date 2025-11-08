@@ -1,0 +1,17 @@
+@import "@styles/variable";
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 586px;
+  gap: 32px;
+  margin-top: 50px;
+  margin-left: 240px;
+  padding-bottom: 24px;
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+}

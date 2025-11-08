@@ -1,0 +1,278 @@
+﻿{
+  "LivingHouseV1":
+  {
+    "LivingHouseV2": 0.9,
+    "PublicCateringV1": 0.6,
+    "PublicCateringV2": 0.7,
+    "MiddleSchool": 0.6,
+    "GeneralSchool": 0.4,
+    "ManagementEstablishment": 0.6,
+    "TradingCompanyV1": 0.6,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.4,
+    "Hospital": 0.7,
+    "Atelier": 0.6,
+    "PublicUtilityCompany": 0.7,
+    "Cinema": 0.9
+  },
+  
+  "LivingHouseV2":
+  {
+    "LivingHouseV1": 0.9,
+    "PublicCateringV1": 0.6,
+    "PublicCateringV2": 0.7,
+    "MiddleSchool": 0.5,
+    "GeneralSchool": 0.3,
+    "ManagementEstablishment": 0.4,
+    "TradingCompanyV1": 0.5,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.7,
+    "Kindergarten": 0.4,
+    "Hospital": 0.6,
+    "Atelier": 0.5,
+    "PublicUtilityCompany": 0.5,
+    "Cinema": 0.9
+  },
+
+  "PublicCateringV1":
+  {
+    "LivingHouseV1": 0.4,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.8,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.8,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.5
+  },
+  
+  "PublicCateringV2":
+  {
+    "LivingHouseV1": 0.4,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.8,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.8,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.5
+  },
+  
+  "MiddleSchool":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.7,
+    "GeneralSchool": 0.7,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+  
+  "GeneralSchool":
+  {
+    "LivingHouseV1": 0.4,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.8,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.8,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "TradingCompanyV1":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.7,
+    "GeneralSchool": 0.7,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "TradingCompanyV2":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.7,
+    "GeneralSchool": 0.7,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "ManagementEstablishment":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.8,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.5
+  },
+
+  "Hostel":
+  {
+    "LivingHouseV1": 0.8,
+    "LivingHouseV2": 0.8,
+    "PublicCateringV1": 0.6,
+    "PublicCateringV2": 0.8,
+    "MiddleSchool": 0.4,
+    "GeneralSchool": 0.3,
+    "ManagementEstablishment": 0.6,
+    "TradingCompanyV1": 0.6,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.8,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.4,
+    "Hospital": 0.7,
+    "Atelier": 0.5,
+    "PublicUtilityCompany": 0.7,
+    "Cinema": 0.9
+  },
+
+  "Hospital":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.6,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "Atelier":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "PublicUtilityCompany":
+  {
+    "LivingHouseV1": 0.5,
+    "LivingHouseV2": 0.4,
+    "PublicCateringV1": 0.8,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.8,
+    "GeneralSchool": 0.8,
+    "ManagementEstablishment": 0.8,
+    "TradingCompanyV1": 0.8,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.8,
+    "Hospital": 0.8,
+    "Atelier": 0.7,
+    "PublicUtilityCompany": 0.8,
+    "Cinema": 0.8
+  },
+
+  "Cinema":
+  {
+    "LivingHouseV1": 0.9,
+    "LivingHouseV2": 0.9,
+    "PublicCateringV1": 0.4,
+    "PublicCateringV2": 0.6,
+    "MiddleSchool": 0.3,
+    "GeneralSchool": 0.2,
+    "ManagementEstablishment": 0.2,
+    "TradingCompanyV1": 0.2,
+    "TradingCompanyV2": 0.8,
+    "Hostel": 0.7,
+    "Barbershop": 0.8,
+    "Kindergarten": 0.2,
+    "Hospital": 0.4,
+    "Atelier": 0.4,
+    "PublicUtilityCompany": 0.5
+  }
+}
